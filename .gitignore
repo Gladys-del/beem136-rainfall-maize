@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Large downloaded rasters (re-created by code/00_download_data.py)
+data/raw/chirps_cache/
+
+# LaTeX / Quarto build files (keep paper/paper.pdf)
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+paper/.quarto/
+paper/paper_files/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
