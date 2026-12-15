@@ -1,5 +1,5 @@
 Step,Rows
 Price observations (robustness sample),1542
-...matched to a rainfall record,1542
+...with rainfall in the same month,1508
 ...with rainfall lags 0-6 all available,1380
 ...of which in main sample,1252
