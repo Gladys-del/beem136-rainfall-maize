@@ -1,0 +1,11 @@
+# Lower bounds only for now. After the first successful full run, replace with exact
+# versions from `uv pip freeze > requirements.txt` (the brief asks for versions).
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+statsmodels>=0.14
+rasterio>=1.3
+requests>=2.31
+boto3>=1.34
+tifffile>=2023.1  # fallback GeoTIFF reader if rasterio is blocked
+jinja2>=3.1
