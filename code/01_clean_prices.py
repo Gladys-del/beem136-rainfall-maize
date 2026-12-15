@@ -41,6 +41,8 @@ log("Market coordinates available", df)
 df["month"] = df["date"].dt.to_period("M").dt.to_timestamp()
 df["priority"] = df["commodity"].map({c: i for i, c in enumerate(config.MAIZE_LABELS)})
 n_dups = df.duplicated(["market_id", "month"]).sum()
+# Alternative rule for the robustness check: average the prices of overlapping labels
+df["price_mean_rule"] = df.groupby(["market_id", "month"])["price"].transform("mean")
 df = (df.sort_values(["market_id", "month", "priority"])
         .drop_duplicates(["market_id", "month"], keep="first"))
 log(f"One price per market-month ({n_dups} overlapping-label rows dropped)", df)
@@ -54,9 +56,11 @@ log(f"Markets with >= {config.MIN_MONTHS_MAIN} monthly prices (main sample)",
     df[df["main_sample"] == 1])
 
 df["log_price"] = np.log(df["price"])          # prices are > 0 after the filter above
+df["log_price_mean_rule"] = np.log(df["price_mean_rule"])
 
 cols = ["market_id", "market", "admin1", "admin2", "latitude", "longitude", "month",
-        "commodity", "priceflag", "price", "log_price", "n_months", "main_sample"]
+        "commodity", "priceflag", "price", "log_price", "price_mean_rule",
+        "log_price_mean_rule", "n_months", "main_sample"]
 config.DERIVED.mkdir(parents=True, exist_ok=True)
 df[cols].to_csv(config.DERIVED / "prices_clean.csv", index=False)
 (df[["market_id", "market", "admin1", "admin2", "latitude", "longitude", "n_months",
