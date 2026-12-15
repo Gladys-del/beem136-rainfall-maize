@@ -1,0 +1,1543 @@
+market_id,market,admin1,admin2,latitude,longitude,month,commodity,priceflag,price,log_price,n_months,main_sample
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2015-01-01,Maize (white),actual,42.0,3.7376696182833684,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2015-02-01,Maize (white),actual,47.0,3.8501476017100584,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2015-03-01,Maize (white),actual,38.0,3.6375861597263857,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2015-04-01,Maize (white),actual,42.0,3.7376696182833684,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2015-05-01,Maize (white),actual,45.0,3.8066624897703196,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2015-06-01,Maize (white),actual,45.0,3.8066624897703196,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2015-07-01,Maize (white),actual,44.0,3.784189633918261,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2015-08-01,Maize (white),actual,46.0,3.828641396489095,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2015-09-01,Maize (white),actual,44.0,3.784189633918261,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2015-10-01,Maize (white),actual,37.0,3.6109179126442243,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2015-11-01,Maize (white),actual,39.0,3.6635616461296463,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2015-12-01,Maize (white),actual,41.0,3.713572066704308,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2016-01-01,Maize (white),actual,41.0,3.713572066704308,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2016-02-01,Maize (white),actual,39.0,3.6635616461296463,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2016-03-01,Maize (white),actual,40.0,3.6888794541139363,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2016-05-01,Maize (white),actual,43.0,3.7612001156935624,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2016-06-01,Maize (white),actual,39.0,3.6635616461296463,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2016-07-01,Maize (white),actual,41.0,3.713572066704308,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2016-08-01,Maize (white),actual,41.0,3.713572066704308,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2016-09-01,Maize (white),actual,37.0,3.6109179126442243,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2016-10-01,Maize (white),actual,43.0,3.7612001156935624,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2016-11-01,Maize (white),actual,48.0,3.871201010907891,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2016-12-01,Maize (white),actual,48.0,3.871201010907891,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2017-01-01,Maize (white),actual,55.0,4.007333185232471,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2017-02-01,Maize (white),actual,52.0,3.9512437185814275,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2017-03-01,Maize (white),actual,57.0,4.04305126783455,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2017-04-01,Maize (white),actual,62.0,4.127134385045092,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2017-05-01,Maize (white),actual,73.0,4.290459441148391,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2017-06-01,Maize (white),actual,81.0,4.394449154672439,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2017-07-01,Maize (white),actual,58.0,4.060443010546419,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2017-08-01,Maize (white),actual,52.0,3.9512437185814275,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2017-09-01,Maize (white),actual,53.0,3.970291913552122,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2017-10-01,Maize (white),actual,53.0,3.970291913552122,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2017-11-01,Maize (white),actual,50.0,3.912023005428146,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2017-12-01,Maize (white),actual,48.0,3.871201010907891,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2018-01-01,Maize (white),actual,52.0,3.9512437185814275,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2018-02-01,Maize (white),actual,53.0,3.970291913552122,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2018-03-01,Maize (white),actual,52.0,3.9512437185814275,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2018-04-01,Maize (white),actual,43.0,3.7612001156935624,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2018-05-01,Maize (white),actual,44.0,3.784189633918261,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2018-06-01,Maize (white),actual,40.0,3.6888794541139363,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2018-07-01,Maize (white),actual,42.0,3.7376696182833684,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2018-08-01,Maize (white),actual,38.0,3.6375861597263857,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2018-09-01,Maize (white),actual,36.0,3.58351893845611,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2018-10-01,Maize (white),actual,33.0,3.4965075614664802,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2018-11-01,Maize (white),actual,35.0,3.5553480614894135,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2018-12-01,Maize (white),actual,36.0,3.58351893845611,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2019-04-01,Maize (white),actual,44.0,3.784189633918261,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2019-05-01,Maize (white),actual,52.0,3.9512437185814275,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2019-06-01,Maize (white),actual,51.0,3.9318256327243257,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2019-07-01,Maize (white),actual,55.7,4.019980146933238,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2019-08-01,Maize (white),actual,54.6,4.000033882750859,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2019-09-01,Maize (white),actual,46.5,3.8394523125933104,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2019-10-01,Maize (white),actual,44.0,3.784189633918261,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2019-11-01,Maize (white),actual,44.0,3.784189633918261,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2019-12-01,Maize (white),actual,46.0,3.828641396489095,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2020-01-01,Maize (white),actual,46.0,3.828641396489095,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2020-02-01,Maize (white),actual,47.3,3.856510295497887,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2020-03-01,Maize (white),actual,48.5,3.8815637979434374,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2020-04-01,Maize (white),actual,51.7,3.9454577815143836,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2020-05-01,Maize (white),actual,52.0,3.9512437185814275,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2020-06-01,Maize (white),actual,51.0,3.9318256327243257,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2020-07-01,Maize (white),actual,47.0,3.8501476017100584,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2020-08-01,Maize (white),actual,41.0,3.713572066704308,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2020-09-01,Maize (white),actual,39.0,3.6635616461296463,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2020-10-01,Maize (white),actual,39.0,3.6635616461296463,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2020-11-01,Maize (white),actual,39.0,3.6635616461296463,68,1
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,2020-12-01,Maize (white),actual,40.0,3.6888794541139363,68,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2015-01-01,Maize (white),actual,33.9,3.5234150143864045,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2015-02-01,Maize (white),actual,37.5,3.624340932976365,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2015-03-01,Maize (white),actual,37.7,3.629660094453965,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2015-04-01,Maize (white),actual,37.0,3.6109179126442243,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2015-05-01,Maize (white),actual,36.0,3.58351893845611,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2015-06-01,Maize (white),actual,36.0,3.58351893845611,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2015-07-01,Maize (white),actual,34.0,3.5263605246161616,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2015-08-01,Maize (white),actual,35.0,3.5553480614894135,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2015-09-01,Maize (white),actual,35.0,3.5553480614894135,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2015-10-01,Maize (white),actual,38.0,3.6375861597263857,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2015-11-01,Maize (white),actual,37.0,3.6109179126442243,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2015-12-01,Maize (white),actual,37.0,3.6109179126442243,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2016-01-01,Maize (white),actual,38.0,3.6375861597263857,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2016-02-01,Maize (white),actual,39.0,3.6635616461296463,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2016-03-01,Maize (white),actual,39.0,3.6635616461296463,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2016-05-01,Maize (white),actual,38.0,3.6375861597263857,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2016-06-01,Maize (white),actual,44.0,3.784189633918261,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2016-07-01,Maize (white),actual,40.0,3.6888794541139363,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2016-08-01,Maize (white),actual,39.0,3.6635616461296463,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2016-09-01,Maize (white),actual,42.0,3.7376696182833684,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2016-10-01,Maize (white),actual,42.0,3.7376696182833684,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2016-11-01,Maize (white),actual,42.0,3.7376696182833684,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2016-12-01,Maize (white),actual,43.0,3.7612001156935624,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2017-01-01,Maize (white),actual,40.0,3.6888794541139363,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2017-02-01,Maize (white),actual,48.0,3.871201010907891,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2017-03-01,Maize (white),actual,58.0,4.060443010546419,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2017-04-01,Maize (white),actual,60.0,4.0943445622221,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2017-05-01,Maize (white),actual,87.9,4.476199804691132,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2017-06-01,Maize (white),actual,57.9,4.05871738457895,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2017-07-01,Maize (white),actual,60.6,4.104294893075269,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2017-08-01,Maize (white),actual,47.8,3.86702563949741,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2017-09-01,Maize (white),actual,46.0,3.828641396489095,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2017-10-01,Maize (white),actual,39.2,3.6686767467964168,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2017-11-01,Maize (white),actual,62.6,4.136765278106052,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2017-12-01,Maize (white),actual,46.3,3.835141961092188,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2018-01-01,Maize (white),actual,47.8,3.86702563949741,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2018-02-01,Maize (white),actual,48.2,3.8753590210565547,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2018-03-01,Maize (white),actual,47.5,3.8607297110405954,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2018-04-01,Maize (white),actual,45.3,3.8133070324889884,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2018-05-01,Maize (white),actual,43.7,3.7773481021015445,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2018-06-01,Maize (white),actual,42.5,3.7495040759303713,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2018-07-01,Maize (white),actual,39.6,3.6788291182604347,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2018-08-01,Maize (white),actual,39.9,3.686376323895818,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2018-09-01,Maize (white),actual,41.6,3.728100167267218,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2018-10-01,Maize (white),actual,37.8,3.632309102625542,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2018-11-01,Maize (white),actual,38.9,3.6609942506244004,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2018-12-01,Maize (white),actual,39.5,3.676300671907076,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2019-01-01,Maize (white),actual,41.1,3.716008121502189,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2019-02-01,Maize (white),actual,41.1,3.716008121502189,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2019-03-01,Maize (white),actual,37.3,3.6189933266497696,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2019-04-01,Maize (white),actual,45.1,3.8088822465086327,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2019-05-01,Maize (white),actual,49.1,3.893859034800475,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2019-06-01,Maize (white),actual,45.0,3.8066624897703196,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2019-07-01,Maize (white),actual,47.9,3.8691155044168695,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2019-08-01,Maize (white),actual,47.2,3.8543938925915096,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2019-09-01,Maize (white),actual,45.5,3.817712325956905,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2019-10-01,Maize (white),actual,47.9,3.8691155044168695,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2019-11-01,Maize (white),actual,45.5,3.817712325956905,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2019-12-01,Maize (white),actual,47.3,3.856510295497887,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2020-01-01,Maize (white),actual,46.9,3.8480176754522337,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2020-02-01,Maize (white),actual,45.7,3.822098297900159,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2020-03-01,Maize (white),actual,41.9,3.735285826928092,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2020-04-01,Maize (white),actual,49.6,3.903990833730882,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2020-05-01,Maize (white),actual,44.8,3.8022081394209395,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2020-06-01,Maize (white),actual,43.7,3.7773481021015445,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2020-07-01,Maize (white),actual,44.3,3.7909846770510898,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2020-08-01,Maize (white),actual,41.7,3.730501128804756,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2020-09-01,Maize (white),actual,38.1,3.6402142821326553,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2020-10-01,Maize (white),actual,41.9,3.735285826928092,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2020-11-01,Maize (white),actual,39.9,3.686376323895818,71,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,2020-12-01,Maize (white),actual,37.6,3.6270040503958487,71,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2015-01-01,Maize (white),actual,41.1,3.716008121502189,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2015-02-01,Maize (white),actual,40.2,3.6938669956249757,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2015-03-01,Maize (white),actual,41.5,3.7256934272366524,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2015-04-01,Maize (white),actual,41.0,3.713572066704308,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2015-05-01,Maize (white),actual,44.0,3.784189633918261,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2015-06-01,Maize (white),actual,50.0,3.912023005428146,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2015-07-01,Maize (white),actual,50.0,3.912023005428146,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2015-08-01,Maize (white),actual,46.0,3.828641396489095,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2015-09-01,Maize (white),actual,48.0,3.871201010907891,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2015-10-01,Maize (white),actual,50.0,3.912023005428146,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2015-11-01,Maize (white),actual,51.25,3.9367156180185177,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2015-12-01,Maize (white),actual,48.33,3.8780524858569927,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2016-01-01,Maize (white),actual,48.0,3.871201010907891,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2016-02-01,Maize (white),actual,47.5,3.8607297110405954,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2016-03-01,Maize (white),actual,48.33,3.8780524858569927,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2016-05-01,Maize (white),actual,47.0,3.8501476017100584,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2016-06-01,Maize (white),actual,45.0,3.8066624897703196,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2016-07-01,Maize (white),actual,44.0,3.784189633918261,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2016-08-01,Maize (white),actual,44.0,3.784189633918261,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2016-09-01,Maize (white),actual,43.0,3.7612001156935624,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2016-10-01,Maize (white),actual,46.0,3.828641396489095,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2016-11-01,Maize (white),actual,48.0,3.871201010907891,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2016-12-01,Maize (white),actual,48.0,3.871201010907891,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2017-01-01,Maize (white),actual,48.0,3.871201010907891,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2017-02-01,Maize (white),actual,52.0,3.9512437185814275,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2017-03-01,Maize (white),actual,54.4,3.996364153861897,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2017-04-01,Maize (white),actual,65.0,4.174387269895637,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2017-05-01,Maize (white),actual,65.0,4.174387269895637,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2017-06-01,Maize (white),actual,65.0,4.174387269895637,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2017-07-01,Maize (white),actual,65.0,4.174387269895637,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2017-08-01,Maize (white),actual,68.0,4.219507705176107,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2017-09-01,Maize (white),actual,70.0,4.248495242049359,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2017-10-01,Maize (white),actual,73.0,4.290459441148391,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2017-11-01,Maize (white),actual,75.0,4.31748811353631,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2017-12-01,Maize (white),actual,60.0,4.0943445622221,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2018-01-01,Maize (white),actual,60.0,4.0943445622221,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2018-02-01,Maize (white),actual,60.0,4.0943445622221,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2018-03-01,Maize (white),actual,55.0,4.007333185232471,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2018-04-01,Maize (white),actual,50.0,3.912023005428146,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2018-05-01,Maize (white),actual,45.0,3.8066624897703196,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2018-06-01,Maize (white),actual,45.0,3.8066624897703196,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2018-07-01,Maize (white),actual,43.0,3.7612001156935624,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2018-08-01,Maize (white),actual,40.0,3.6888794541139363,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2018-09-01,Maize (white),actual,40.0,3.6888794541139363,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2018-10-01,Maize (white),actual,45.0,3.8066624897703196,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2018-11-01,Maize (white),actual,45.0,3.8066624897703196,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2018-12-01,Maize (white),actual,48.0,3.871201010907891,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2019-01-01,Maize (white),actual,43.0,3.7612001156935624,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2019-02-01,Maize (white),actual,45.0,3.8066624897703196,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2019-03-01,Maize (white),actual,49.0,3.8918202981106265,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2019-04-01,Maize (white),actual,52.0,3.9512437185814275,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2019-05-01,Maize (white),actual,54.0,3.9889840465642745,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2019-06-01,Maize (white),actual,52.0,3.9512437185814275,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2019-07-01,Maize (white),actual,54.0,3.9889840465642745,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2019-08-01,Maize (white),actual,60.8,4.107589788972121,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2019-09-01,Maize (white),actual,55.4,4.014579593753238,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2019-10-01,Maize (white),actual,49.0,3.8918202981106265,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2019-11-01,Maize (white),actual,45.0,3.8066624897703196,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2019-12-01,Maize (white),actual,46.0,3.828641396489095,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2020-01-01,Maize (white),actual,53.0,3.970291913552122,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2020-02-01,Maize (white),actual,50.0,3.912023005428146,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2020-03-01,Maize (white),actual,47.0,3.8501476017100584,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2020-04-01,Maize (white),actual,54.0,3.9889840465642745,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2020-05-01,Maize (white),actual,53.0,3.970291913552122,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2020-06-01,Maize (white),actual,54.0,3.9889840465642745,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2020-07-01,Maize (white),actual,50.0,3.912023005428146,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2020-09-01,Maize (white),actual,53.0,3.970291913552122,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2020-10-01,Maize (white),actual,55.0,4.007333185232471,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2020-11-01,Maize (white),actual,53.0,3.970291913552122,70,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,2020-12-01,Maize (white),actual,55.0,4.007333185232471,70,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2015-01-01,Maize (white),actual,65.0,4.174387269895637,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2015-02-01,Maize (white),actual,65.0,4.174387269895637,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2015-03-01,Maize (white),actual,65.0,4.174387269895637,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2015-04-01,Maize (white),actual,65.0,4.174387269895637,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2015-05-01,Maize (white),actual,60.0,4.0943445622221,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2015-06-01,Maize (white),actual,50.0,3.912023005428146,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2015-07-01,Maize (white),actual,50.0,3.912023005428146,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2015-08-01,Maize (white),actual,50.0,3.912023005428146,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2015-09-01,Maize (white),actual,50.0,3.912023005428146,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2015-10-01,Maize (white),actual,50.0,3.912023005428146,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2015-11-01,Maize (white),actual,50.0,3.912023005428146,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2015-12-01,Maize (white),actual,50.0,3.912023005428146,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2016-01-01,Maize (white),actual,50.0,3.912023005428146,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2016-02-01,Maize (white),actual,50.0,3.912023005428146,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2016-03-01,Maize (white),actual,50.0,3.912023005428146,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2016-05-01,Maize (white),actual,51.0,3.9318256327243257,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2016-06-01,Maize (white),actual,60.0,4.0943445622221,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2016-07-01,Maize (white),actual,50.0,3.912023005428146,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2016-08-01,Maize (white),actual,50.0,3.912023005428146,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2016-09-01,Maize (white),actual,50.0,3.912023005428146,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2016-10-01,Maize (white),actual,55.0,4.007333185232471,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2016-11-01,Maize (white),actual,55.0,4.007333185232471,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2016-12-01,Maize (white),actual,55.0,4.007333185232471,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2017-01-01,Maize (white),actual,55.0,4.007333185232471,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2017-02-01,Maize (white),actual,55.0,4.007333185232471,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2017-03-01,Maize (white),actual,59.0,4.07753744390572,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2017-04-01,Maize (white),actual,60.0,4.0943445622221,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2017-05-01,Maize (white),actual,50.0,3.912023005428146,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2017-06-01,Maize (white),actual,60.0,4.0943445622221,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2017-07-01,Maize (white),actual,60.0,4.0943445622221,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2017-08-01,Maize (white),actual,65.0,4.174387269895637,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2017-09-01,Maize (white),actual,65.0,4.174387269895637,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2017-10-01,Maize (white),actual,65.0,4.174387269895637,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2017-11-01,Maize (white),actual,65.0,4.174387269895637,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2017-12-01,Maize (white),actual,65.0,4.174387269895637,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2018-01-01,Maize (white),actual,65.0,4.174387269895637,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2018-02-01,Maize (white),actual,65.0,4.174387269895637,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2018-03-01,Maize (white),actual,65.0,4.174387269895637,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2018-04-01,Maize (white),actual,80.0,4.382026634673881,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2018-05-01,Maize (white),actual,60.0,4.0943445622221,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2018-06-01,Maize (white),actual,60.0,4.0943445622221,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2018-07-01,Maize (white),actual,60.0,4.0943445622221,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2018-08-01,Maize (white),actual,60.0,4.0943445622221,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2018-09-01,Maize (white),actual,60.0,4.0943445622221,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2018-10-01,Maize (white),actual,60.0,4.0943445622221,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2018-11-01,Maize (white),actual,60.0,4.0943445622221,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2018-12-01,Maize (white),actual,60.0,4.0943445622221,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2019-01-01,Maize (white),actual,65.0,4.174387269895637,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2019-02-01,Maize (white),actual,65.0,4.174387269895637,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2019-03-01,Maize (white),actual,65.0,4.174387269895637,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2019-04-01,Maize (white),actual,65.0,4.174387269895637,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2019-05-01,Maize (white),actual,65.0,4.174387269895637,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2019-06-01,Maize (white),actual,67.0,4.204692619390966,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2019-07-01,Maize (white),actual,68.0,4.219507705176107,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2019-08-01,Maize (white),actual,68.0,4.219507705176107,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2019-09-01,Maize (white),actual,68.0,4.219507705176107,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2019-10-01,Maize (white),actual,67.0,4.204692619390966,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2019-11-01,Maize (white),actual,68.0,4.219507705176107,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2019-12-01,Maize (white),actual,68.0,4.219507705176107,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2020-04-01,Maize (white),actual,68.0,4.219507705176107,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2020-05-01,Maize (white),actual,68.0,4.219507705176107,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2020-06-01,Maize (white),actual,68.0,4.219507705176107,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2020-07-01,Maize (white),actual,68.0,4.219507705176107,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2020-08-01,Maize (white),actual,68.0,4.219507705176107,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2020-09-01,Maize (white),actual,70.0,4.248495242049359,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2020-10-01,Maize (white),actual,70.0,4.248495242049359,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2020-11-01,Maize (white),actual,70.0,4.248495242049359,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2020-12-01,Maize (white),actual,70.0,4.248495242049359,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2023-12-01,"Maize (white, dry)",actual,100.0,4.605170185988092,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2024-03-01,"Maize (white, dry)",actual,100.0,4.605170185988092,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2024-06-01,"Maize (white, dry)",actual,125.0,4.8283137373023015,72,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,2026-03-01,"Maize (white, dry)",actual,95.0,4.553876891600541,72,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2006-01-01,Maize (white),actual,17.0,2.833213344056216,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2006-02-01,Maize (white),actual,18.0,2.8903717578961645,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2006-03-01,Maize (white),actual,18.0,2.8903717578961645,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2006-04-01,Maize (white),actual,19.0,2.9444389791664403,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2006-05-01,Maize (white),actual,22.0,3.091042453358316,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2006-06-01,Maize (white),actual,22.0,3.091042453358316,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2006-07-01,Maize (white),actual,22.0,3.091042453358316,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2006-08-01,Maize (white),actual,21.0,3.044522437723423,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2006-09-01,Maize (white),actual,19.0,2.9444389791664403,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2006-10-01,Maize (white),actual,19.0,2.9444389791664403,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2006-11-01,Maize (white),actual,19.0,2.9444389791664403,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2006-12-01,Maize (white),actual,20.0,2.995732273553991,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2007-01-01,Maize (white),actual,18.0,2.8903717578961645,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2007-02-01,Maize (white),actual,17.0,2.833213344056216,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2007-03-01,Maize (white),actual,8.0,2.0794415416798357,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2007-04-01,Maize (white),actual,8.0,2.0794415416798357,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2007-05-01,Maize (white),actual,8.0,2.0794415416798357,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2007-06-01,Maize (white),actual,9.0,2.1972245773362196,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2007-07-01,Maize (white),actual,9.0,2.1972245773362196,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2007-08-01,Maize (white),actual,9.0,2.1972245773362196,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2007-09-01,Maize (white),actual,9.0,2.1972245773362196,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2007-10-01,Maize (white),actual,9.0,2.1972245773362196,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2007-11-01,Maize (white),actual,9.0,2.1972245773362196,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2007-12-01,Maize (white),actual,14.0,2.6390573296152584,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2008-01-01,Maize (white),actual,16.0,2.772588722239781,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2008-02-01,Maize (white),actual,15.0,2.70805020110221,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2008-03-01,Maize (white),actual,15.0,2.70805020110221,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2008-04-01,Maize (white),actual,13.0,2.5649493574615367,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2008-05-01,Maize (white),actual,20.0,2.995732273553991,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2008-06-01,Maize (white),actual,22.0,3.091042453358316,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2008-07-01,Maize (white),actual,27.0,3.295836866004329,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2008-08-01,Maize (white),actual,30.0,3.4011973816621555,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2008-09-01,Maize (white),actual,30.0,3.4011973816621555,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2008-10-01,Maize (white),actual,34.0,3.5263605246161616,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2008-11-01,Maize (white),actual,35.0,3.5553480614894135,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2008-12-01,Maize (white),actual,30.0,3.4011973816621555,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2009-01-01,Maize (white),actual,30.0,3.4011973816621555,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2009-02-01,Maize (white),actual,35.0,3.5553480614894135,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2009-03-01,Maize (white),actual,35.0,3.5553480614894135,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2009-04-01,Maize (white),actual,35.0,3.5553480614894135,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2009-05-01,Maize (white),actual,36.0,3.58351893845611,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2009-06-01,Maize (white),actual,36.0,3.58351893845611,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2009-07-01,Maize (white),actual,33.0,3.4965075614664802,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2009-08-01,Maize (white),actual,30.0,3.4011973816621555,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2009-09-01,Maize (white),actual,30.0,3.4011973816621555,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2009-10-01,Maize (white),actual,30.0,3.4011973816621555,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2009-11-01,Maize (white),actual,30.0,3.4011973816621555,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2009-12-01,Maize (white),actual,30.0,3.4011973816621555,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2010-01-01,Maize (white),actual,30.0,3.4011973816621555,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2010-02-01,Maize (white),actual,20.0,2.995732273553991,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2010-03-01,Maize (white),actual,16.0,2.772588722239781,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2010-04-01,Maize (white),actual,13.0,2.5649493574615367,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2010-05-01,Maize (white),actual,13.0,2.5649493574615367,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2010-06-01,Maize (white),actual,6.0,1.791759469228055,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2010-07-01,Maize (white),actual,15.0,2.70805020110221,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2010-08-01,Maize (white),actual,13.0,2.5649493574615367,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2010-09-01,Maize (white),actual,13.0,2.5649493574615367,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2010-10-01,Maize (white),actual,14.0,2.6390573296152584,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2010-11-01,Maize (white),actual,18.0,2.8903717578961645,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2010-12-01,Maize (white),actual,16.0,2.772588722239781,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2011-01-01,Maize (white),actual,17.0,2.833213344056216,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2011-02-01,Maize (white),actual,17.0,2.833213344056216,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2011-03-01,Maize (white),actual,22.0,3.091042453358316,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2011-04-01,Maize (white),actual,30.0,3.4011973816621555,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2011-05-01,Maize (white),actual,45.0,3.8066624897703196,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2011-06-01,Maize (white),actual,46.0,3.828641396489095,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2011-07-01,Maize (white),actual,45.0,3.8066624897703196,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2011-08-01,Maize (white),actual,39.0,3.6635616461296463,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2011-09-01,Maize (white),actual,41.0,3.713572066704308,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2011-10-01,Maize (white),actual,40.62,3.7042605561522386,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2011-11-01,Maize (white),actual,41.63,3.728821061206884,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2011-12-01,Maize (white),actual,42.55,3.750679855019383,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2012-01-01,Maize (white),actual,42.0,3.7376696182833684,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2012-02-01,Maize (white),actual,38.0,3.6375861597263857,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2012-03-01,Maize (white),actual,37.0,3.6109179126442243,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2012-04-01,Maize (white),actual,37.0,3.6109179126442243,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2012-05-01,Maize (white),actual,41.0,3.713572066704308,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2012-06-01,Maize (white),actual,41.0,3.713572066704308,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2012-07-01,Maize (white),actual,41.0,3.713572066704308,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2012-08-01,Maize (white),actual,42.0,3.7376696182833684,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2012-09-01,Maize (white),actual,40.0,3.6888794541139363,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2012-10-01,Maize (white),actual,40.0,3.6888794541139363,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2012-11-01,Maize (white),actual,39.0,3.6635616461296463,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2012-12-01,Maize (white),actual,37.0,3.6109179126442243,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2013-01-01,Maize (white),actual,37.0,3.6109179126442243,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2013-02-01,Maize (white),actual,33.0,3.4965075614664802,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2013-03-01,Maize (white),actual,30.0,3.4011973816621555,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2013-04-01,Maize (white),actual,34.0,3.5263605246161616,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2013-05-01,Maize (white),actual,31.0,3.4339872044851463,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2013-06-01,Maize (white),actual,33.0,3.4965075614664802,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2013-07-01,Maize (white),actual,32.0,3.4657359027997265,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2013-08-01,Maize (white),actual,33.0,3.4965075614664802,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2013-09-01,Maize (white),actual,34.0,3.5263605246161616,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2013-10-01,Maize (white),actual,37.0,3.6109179126442243,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2013-11-01,Maize (white),actual,38.0,3.6375861597263857,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2013-12-01,Maize (white),actual,38.0,3.6375861597263857,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2014-01-01,Maize (white),actual,37.0,3.6109179126442243,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2014-02-01,Maize (white),actual,35.0,3.5553480614894135,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2014-03-01,Maize (white),actual,36.0,3.58351893845611,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2014-04-01,Maize (white),actual,36.0,3.58351893845611,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2014-05-01,Maize (white),actual,37.0,3.6109179126442243,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2014-06-01,Maize (white),actual,38.0,3.6375861597263857,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2014-07-01,Maize (white),actual,39.0,3.6635616461296463,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2014-08-01,Maize (white),actual,36.0,3.58351893845611,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2014-09-01,Maize (white),actual,34.0,3.5263605246161616,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2014-10-01,Maize (white),actual,32.0,3.4657359027997265,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2014-11-01,Maize (white),actual,32.0,3.4657359027997265,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2014-12-01,Maize (white),actual,30.0,3.4011973816621555,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2015-01-01,Maize (white),actual,29.0,3.367295829986474,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2015-02-01,Maize (white),actual,29.0,3.367295829986474,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2015-03-01,Maize (white),actual,30.0,3.4011973816621555,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2015-04-01,Maize (white),actual,33.0,3.4965075614664802,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2015-05-01,Maize (white),actual,37.0,3.6109179126442243,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2015-06-01,Maize (white),actual,35.0,3.5553480614894135,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2015-07-01,Maize (white),actual,37.0,3.6109179126442243,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2015-08-01,Maize (white),actual,36.0,3.58351893845611,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2015-09-01,Maize (white),actual,33.0,3.4965075614664802,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2015-10-01,Maize (white),actual,34.0,3.5263605246161616,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2015-11-01,Maize (white),actual,33.0,3.4965075614664802,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2015-12-01,Maize (white),actual,33.0,3.4965075614664802,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2016-01-01,Maize (white),actual,31.0,3.4339872044851463,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2016-02-01,Maize (white),actual,31.0,3.4339872044851463,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2016-03-01,Maize (white),actual,29.0,3.367295829986474,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2016-04-01,Maize (white),actual,29.0,3.367295829986474,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2016-05-01,Maize (white),actual,28.0,3.332204510175204,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2016-06-01,Maize (white),actual,28.0,3.332204510175204,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2016-07-01,Maize (white),actual,31.0,3.4339872044851463,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2016-08-01,Maize (white),actual,33.0,3.4965075614664802,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2016-09-01,Maize (white),actual,34.0,3.5263605246161616,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2016-10-01,Maize (white),actual,34.0,3.5263605246161616,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2016-11-01,Maize (white),actual,35.0,3.5553480614894135,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2016-12-01,Maize (white),actual,35.0,3.5553480614894135,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2017-01-01,Maize (white),actual,38.0,3.6375861597263857,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2017-02-01,Maize (white),actual,48.0,3.871201010907891,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2017-03-01,Maize (white),actual,46.2,3.832979798087693,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2017-04-01,Maize (white),actual,54.0,3.9889840465642745,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2017-05-01,Maize (white),actual,58.0,4.060443010546419,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2017-06-01,Maize (white),actual,58.0,4.060443010546419,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2017-07-01,Maize (white),actual,58.0,4.060443010546419,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2017-08-01,Maize (white),actual,45.0,3.8066624897703196,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2017-09-01,Maize (white),actual,41.0,3.713572066704308,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2017-10-01,Maize (white),actual,37.0,3.6109179126442243,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2017-11-01,Maize (white),actual,37.0,3.6109179126442243,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2017-12-01,Maize (white),actual,35.0,3.5553480614894135,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2018-01-01,Maize (white),actual,36.9,3.6082115510464816,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2018-02-01,Maize (white),actual,36.0,3.58351893845611,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2018-03-01,Maize (white),actual,34.0,3.5263605246161616,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2018-04-01,Maize (white),actual,30.0,3.4011973816621555,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2018-05-01,Maize (white),actual,30.0,3.4011973816621555,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2018-06-01,Maize (white),actual,31.0,3.4339872044851463,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2018-07-01,Maize (white),actual,29.6,3.3877743613300146,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2018-08-01,Maize (white),actual,30.0,3.4011973816621555,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2018-09-01,Maize (white),actual,27.0,3.295836866004329,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2018-10-01,Maize (white),actual,33.56,3.5133348815990053,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2018-11-01,Maize (white),actual,26.9,3.292126286607793,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2018-12-01,Maize (white),actual,27.9,3.32862668882732,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2019-01-01,Maize (white),actual,29.0,3.367295829986474,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2019-02-01,Maize (white),actual,27.0,3.295836866004329,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2019-03-01,Maize (white),actual,29.0,3.367295829986474,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2019-04-01,Maize (white),actual,34.0,3.5263605246161616,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2019-05-01,Maize (white),actual,42.0,3.7376696182833684,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2019-06-01,Maize (white),actual,41.0,3.713572066704308,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2019-07-01,Maize (white),actual,43.5,3.7727609380946383,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2019-08-01,Maize (white),actual,44.8,3.8022081394209395,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2019-09-01,Maize (white),actual,43.3,3.768152635008444,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2019-10-01,Maize (white),actual,44.6,3.7977338590260183,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2019-11-01,Maize (white),actual,43.6,3.775057150354989,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2019-12-01,Maize (white),actual,44.6,3.7977338590260183,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2020-01-01,Maize (white),actual,38.0,3.6375861597263857,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2020-02-01,Maize (white),actual,37.0,3.6109179126442243,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2020-03-01,Maize (white),actual,30.0,3.4011973816621555,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2020-04-01,Maize (white),actual,32.0,3.4657359027997265,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2020-05-01,Maize (white),actual,34.0,3.5263605246161616,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2020-06-01,Maize (white),actual,33.0,3.4965075614664802,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2020-07-01,Maize (white),actual,34.0,3.5263605246161616,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2020-08-01,Maize (white),actual,33.0,3.4965075614664802,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2020-09-01,Maize (white),actual,34.0,3.5263605246161616,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2020-10-01,Maize (white),actual,33.0,3.4965075614664802,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2020-11-01,Maize (white),actual,35.0,3.5553480614894135,180,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,2020-12-01,Maize (white),actual,33.0,3.4965075614664802,180,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2006-01-01,Maize (white),actual,26.0,3.258096538021482,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2006-02-01,Maize (white),actual,28.0,3.332204510175204,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2006-03-01,Maize (white),actual,27.0,3.295836866004329,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2006-04-01,Maize (white),actual,30.0,3.4011973816621555,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2006-05-01,Maize (white),actual,26.0,3.258096538021482,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2006-06-01,Maize (white),actual,27.0,3.295836866004329,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2006-07-01,Maize (white),actual,26.0,3.258096538021482,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2006-08-01,Maize (white),actual,27.0,3.295836866004329,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2006-09-01,Maize (white),actual,29.0,3.367295829986474,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2006-10-01,Maize (white),actual,30.0,3.4011973816621555,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2006-11-01,Maize (white),actual,28.0,3.332204510175204,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2006-12-01,Maize (white),actual,28.0,3.332204510175204,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2007-01-01,Maize (white),actual,30.0,3.4011973816621555,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2007-02-01,Maize (white),actual,30.0,3.4011973816621555,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2007-03-01,Maize (white),actual,30.0,3.4011973816621555,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2007-04-01,Maize (white),actual,31.0,3.4339872044851463,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2007-05-01,Maize (white),actual,29.0,3.367295829986474,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2007-06-01,Maize (white),actual,30.0,3.4011973816621555,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2007-07-01,Maize (white),actual,30.0,3.4011973816621555,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2007-08-01,Maize (white),actual,28.0,3.332204510175204,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2007-09-01,Maize (white),actual,28.0,3.332204510175204,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2007-10-01,Maize (white),actual,27.0,3.295836866004329,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2007-11-01,Maize (white),actual,27.0,3.295836866004329,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2007-12-01,Maize (white),actual,30.0,3.4011973816621555,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2008-01-01,Maize (white),actual,37.0,3.6109179126442243,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2008-02-01,Maize (white),actual,38.0,3.6375861597263857,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2008-03-01,Maize (white),actual,35.0,3.5553480614894135,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2008-04-01,Maize (white),actual,40.0,3.6888794541139363,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2008-05-01,Maize (white),actual,55.0,4.007333185232471,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2008-06-01,Maize (white),actual,50.0,3.912023005428146,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2008-07-01,Maize (white),actual,47.0,3.8501476017100584,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2008-08-01,Maize (white),actual,43.0,3.7612001156935624,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2008-09-01,Maize (white),actual,45.0,3.8066624897703196,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2008-10-01,Maize (white),actual,44.0,3.784189633918261,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2008-11-01,Maize (white),actual,42.0,3.7376696182833684,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2008-12-01,Maize (white),actual,42.0,3.7376696182833684,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2009-01-01,Maize (white),actual,49.0,3.8918202981106265,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2009-02-01,Maize (white),actual,43.0,3.7612001156935624,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2009-03-01,Maize (white),actual,40.0,3.6888794541139363,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2009-04-01,Maize (white),actual,41.0,3.713572066704308,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2009-05-01,Maize (white),actual,46.0,3.828641396489095,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2009-06-01,Maize (white),actual,47.7,3.8649313978942956,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2009-07-01,Maize (white),actual,52.0,3.9512437185814275,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2009-08-01,Maize (white),actual,48.0,3.871201010907891,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2009-09-01,Maize (white),actual,51.0,3.9318256327243257,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2009-10-01,Maize (white),actual,51.0,3.9318256327243257,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2009-11-01,Maize (white),actual,46.7,3.8437441646748516,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2009-12-01,Maize (white),actual,45.8,3.824284091120139,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2010-01-01,Maize (white),actual,49.6,3.903990833730882,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2010-02-01,Maize (white),actual,45.7,3.822098297900159,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2010-03-01,Maize (white),actual,44.5,3.7954891891721947,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2010-04-01,Maize (white),actual,44.93,3.8051057230820686,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2010-05-01,Maize (white),actual,46.0,3.828641396489095,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2010-06-01,Maize (white),actual,44.0,3.784189633918261,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2010-07-01,Maize (white),actual,43.61,3.775286481854675,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2010-08-01,Maize (white),actual,44.0,3.784189633918261,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2010-09-01,Maize (white),actual,46.29,3.8349259550431793,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2010-10-01,Maize (white),actual,44.0,3.784189633918261,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2010-11-01,Maize (white),actual,44.7,3.7999735016195233,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2010-12-01,Maize (white),actual,42.29,3.7445506514843974,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2011-01-01,Maize (white),actual,44.0,3.784189633918261,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2011-02-01,Maize (white),actual,42.6,3.751854253275325,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2011-03-01,Maize (white),actual,46.0,3.828641396489095,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2011-04-01,Maize (white),actual,54.9,4.005513348515485,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2011-05-01,Maize (white),actual,60.0,4.0943445622221,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2011-06-01,Maize (white),actual,64.0,4.1588830833596715,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2011-07-01,Maize (white),actual,74.8,4.314817884980432,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2011-08-01,Maize (white),actual,72.73,4.286753954166449,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2011-09-01,Maize (white),actual,65.55,4.182813210209709,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2011-10-01,Maize (white),actual,64.3,4.163559631243574,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2011-11-01,Maize (white),actual,64.23,4.162470391269701,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2011-12-01,Maize (white),actual,64.58,4.167904765330129,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2012-01-01,Maize (white),actual,61.35,4.116595171156921,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2012-02-01,Maize (white),actual,56.0,4.02535169073515,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2012-03-01,Maize (white),actual,54.98,4.0069694827371,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2012-04-01,Maize (white),actual,60.13,4.0965088850514775,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2012-05-01,Maize (white),actual,58.75,4.073291153024268,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2012-06-01,Maize (white),actual,58.65,4.0715875750994845,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2012-07-01,Maize (white),actual,68.2,4.222444564849416,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2012-08-01,Maize (white),actual,62.55,4.13596623691292,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2012-09-01,Maize (white),actual,66.0,4.189654742026425,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2012-10-01,Maize (white),actual,76.62,4.338858139272503,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2012-11-01,Maize (white),actual,78.02,4.35696520407851,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2012-12-01,Maize (white),actual,81.83,4.4046439245392905,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2013-01-01,Maize (white),actual,75.8,4.328098292648326,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2013-02-01,Maize (white),actual,78.78,4.36665915754276,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2013-03-01,Maize (white),actual,82.7,4.415219602029645,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2013-04-01,Maize (white),actual,87.8,4.475061500641071,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2013-05-01,Maize (white),actual,84.75,4.43970574626056,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2013-06-01,Maize (white),actual,86.35,4.458408804592688,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2013-07-01,Maize (white),actual,76.5,4.33729074083249,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2013-08-01,Maize (white),actual,76.04,4.331259517620229,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2013-09-01,Maize (white),actual,71.88,4.274998061915358,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2013-10-01,Maize (white),actual,74.17,4.306359755748467,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2013-11-01,Maize (white),actual,74.58,4.311872374750675,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2013-12-01,Maize (white),actual,71.93,4.2756934238792645,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2014-01-01,Maize (white),actual,84.0,4.430816798843313,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2014-02-01,Maize (white),actual,78.05,4.357349646961441,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2014-04-01,Maize (white),actual,70.1,4.249922794040544,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2014-05-01,Maize (white),actual,75.02,4.317754744653741,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2014-06-01,Maize (white),actual,81.83,4.4046439245392905,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2014-07-01,Maize (white),actual,77.1,4.345103280569283,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2014-08-01,Maize (white),actual,80.78,4.391729410135267,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2014-09-01,Maize (white),actual,71.55,4.27039650600246,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2014-10-01,Maize (white),actual,75.0,4.31748811353631,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2014-11-01,Maize (white),actual,72.0,4.276666119016055,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2014-12-01,Maize (white),actual,79.0,4.3694478524670215,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2015-01-01,Maize (white),actual,82.0,4.406719247264253,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2015-02-01,Maize (white),actual,74.0,4.30406509320417,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2015-03-01,Maize (white),actual,70.0,4.248495242049359,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2015-04-01,Maize (white),actual,78.0,4.356708826689592,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2015-05-01,Maize (white),actual,69.0,4.23410650459726,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2015-06-01,Maize (white),actual,73.0,4.290459441148391,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2015-07-01,Maize (white),actual,75.0,4.31748811353631,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2015-08-01,Maize (white),actual,82.0,4.406719247264253,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2015-09-01,Maize (white),actual,76.0,4.330733340286331,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2015-10-01,Maize (white),actual,79.0,4.3694478524670215,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2015-11-01,Maize (white),actual,78.0,4.356708826689592,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2015-12-01,Maize (white),actual,81.0,4.394449154672439,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2016-01-01,Maize (white),actual,81.0,4.394449154672439,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2016-02-01,Maize (white),actual,75.0,4.31748811353631,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2016-03-01,Maize (white),actual,76.0,4.330733340286331,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2016-05-01,Maize (white),actual,84.0,4.430816798843313,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2016-06-01,Maize (white),actual,75.0,4.31748811353631,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2016-07-01,Maize (white),actual,75.0,4.31748811353631,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2016-08-01,Maize (white),actual,69.0,4.23410650459726,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2016-09-01,Maize (white),actual,71.0,4.2626798770413155,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2016-10-01,Maize (white),actual,73.0,4.290459441148391,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2016-11-01,Maize (white),actual,74.0,4.30406509320417,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2016-12-01,Maize (white),actual,77.0,4.343805421853684,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2017-01-01,Maize (white),actual,87.0,4.465908118654584,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2017-02-01,Maize (white),actual,82.0,4.406719247264253,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2017-03-01,Maize (white),actual,90.7,4.507557357121091,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2017-04-01,Maize (white),actual,92.6,4.528289141652134,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2017-05-01,Maize (white),actual,98.0,4.584967478670572,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2017-06-01,Maize (white),actual,100.0,4.605170185988092,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2017-07-01,Maize (white),actual,91.0,4.51085950651685,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2017-08-01,Maize (white),actual,88.0,4.477336814478207,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2017-09-01,Maize (white),actual,87.0,4.465908118654584,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2017-10-01,Maize (white),actual,81.0,4.394449154672439,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2017-11-01,Maize (white),actual,80.0,4.382026634673881,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2017-12-01,Maize (white),actual,81.0,4.394449154672439,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2018-01-01,Maize (white),actual,82.0,4.406719247264253,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2018-02-01,Maize (white),actual,85.5,4.448516375942715,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2018-03-01,Maize (white),actual,86.3,4.457829598089382,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2018-04-01,Maize (white),actual,85.0,4.442651256490317,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2018-05-01,Maize (white),actual,84.0,4.430816798843313,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2018-06-01,Maize (white),actual,83.0,4.418840607796598,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2018-07-01,Maize (white),actual,81.0,4.394449154672439,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2018-08-01,Maize (white),actual,59.0,4.07753744390572,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2018-09-01,Maize (white),actual,63.0,4.143134726391533,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2018-10-01,Maize (white),actual,61.0,4.110873864173311,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2018-11-01,Maize (white),actual,62.0,4.127134385045092,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2018-12-01,Maize (white),actual,60.0,4.0943445622221,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2019-01-01,Maize (white),actual,66.0,4.189654742026425,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2019-02-01,Maize (white),actual,64.8,4.1713056033582285,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2019-03-01,Maize (white),actual,61.0,4.110873864173311,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2019-04-01,Maize (white),actual,61.0,4.110873864173311,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2019-05-01,Maize (white),actual,66.0,4.189654742026425,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2019-06-01,Maize (white),actual,63.0,4.143134726391533,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2019-07-01,Maize (white),actual,66.7,4.200204952921578,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2019-08-01,Maize (white),actual,67.1,4.206184043977636,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2019-09-01,Maize (white),actual,66.3,4.194189897191817,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2019-10-01,Maize (white),actual,67.0,4.204692619390966,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2019-11-01,Maize (white),actual,64.0,4.1588830833596715,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2019-12-01,Maize (white),actual,65.0,4.174387269895637,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2020-01-01,Maize (white),actual,64.0,4.1588830833596715,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2020-02-01,Maize (white),actual,64.0,4.1588830833596715,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2020-04-01,Maize (white),actual,60.0,4.0943445622221,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2020-05-01,Maize (white),actual,70.0,4.248495242049359,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2020-06-01,Maize (white),actual,69.0,4.23410650459726,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2020-07-01,Maize (white),actual,71.0,4.2626798770413155,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2020-08-01,Maize (white),actual,70.0,4.248495242049359,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2020-09-01,Maize (white),actual,70.0,4.248495242049359,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2020-10-01,Maize (white),actual,68.0,4.219507705176107,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2020-11-01,Maize (white),actual,65.0,4.174387269895637,177,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,2020-12-01,Maize (white),actual,65.0,4.174387269895637,177,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2006-01-01,Maize (white),actual,30.0,3.4011973816621555,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2006-02-01,Maize (white),actual,29.0,3.367295829986474,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2006-03-01,Maize (white),actual,27.0,3.295836866004329,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2006-04-01,Maize (white),actual,28.0,3.332204510175204,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2006-05-01,Maize (white),actual,25.0,3.2188758248682006,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2006-06-01,Maize (white),actual,22.0,3.091042453358316,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2006-07-01,Maize (white),actual,23.0,3.1354942159291497,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2006-08-01,Maize (white),actual,23.0,3.1354942159291497,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2006-09-01,Maize (white),actual,22.0,3.091042453358316,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2006-10-01,Maize (white),actual,23.0,3.1354942159291497,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2006-11-01,Maize (white),actual,31.0,3.4339872044851463,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2006-12-01,Maize (white),actual,28.0,3.332204510175204,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2007-01-01,Maize (white),actual,20.0,2.995732273553991,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2007-02-01,Maize (white),actual,23.0,3.1354942159291497,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2007-03-01,Maize (white),actual,22.0,3.091042453358316,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2007-04-01,Maize (white),actual,26.0,3.258096538021482,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2007-05-01,Maize (white),actual,33.0,3.4965075614664802,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2007-06-01,Maize (white),actual,29.0,3.367295829986474,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2007-07-01,Maize (white),actual,25.0,3.2188758248682006,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2007-08-01,Maize (white),actual,30.0,3.4011973816621555,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2007-09-01,Maize (white),actual,29.0,3.367295829986474,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2007-10-01,Maize (white),actual,31.0,3.4339872044851463,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2007-11-01,Maize (white),actual,26.0,3.258096538021482,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2007-12-01,Maize (white),actual,31.0,3.4339872044851463,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2008-01-01,Maize (white),actual,31.0,3.4339872044851463,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2008-02-01,Maize (white),actual,29.0,3.367295829986474,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2008-03-01,Maize (white),actual,33.0,3.4965075614664802,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2008-04-01,Maize (white),actual,31.0,3.4339872044851463,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2008-05-01,Maize (white),actual,34.0,3.5263605246161616,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2008-06-01,Maize (white),actual,31.0,3.4339872044851463,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2008-07-01,Maize (white),actual,32.0,3.4657359027997265,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2008-08-01,Maize (white),actual,34.0,3.5263605246161616,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2008-09-01,Maize (white),actual,34.0,3.5263605246161616,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2008-10-01,Maize (white),actual,35.0,3.5553480614894135,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2008-11-01,Maize (white),actual,36.0,3.58351893845611,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2008-12-01,Maize (white),actual,37.0,3.6109179126442243,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2009-01-01,Maize (white),actual,37.0,3.6109179126442243,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2009-02-01,Maize (white),actual,35.0,3.5553480614894135,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2009-03-01,Maize (white),actual,37.0,3.6109179126442243,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2009-04-01,Maize (white),actual,39.0,3.6635616461296463,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2009-05-01,Maize (white),actual,40.0,3.6888794541139363,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2009-06-01,Maize (white),actual,43.0,3.7612001156935624,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2009-07-01,Maize (white),actual,44.0,3.784189633918261,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2009-08-01,Maize (white),actual,44.0,3.784189633918261,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2009-09-01,Maize (white),actual,40.0,3.6888794541139363,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2009-10-01,Maize (white),actual,41.0,3.713572066704308,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2009-11-01,Maize (white),actual,39.0,3.6635616461296463,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2009-12-01,Maize (white),actual,36.0,3.58351893845611,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2010-01-01,Maize (white),actual,36.0,3.58351893845611,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2010-02-01,Maize (white),actual,39.0,3.6635616461296463,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2010-03-01,Maize (white),actual,34.0,3.5263605246161616,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2010-04-01,Maize (white),actual,33.0,3.4965075614664802,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2010-05-01,Maize (white),actual,36.0,3.58351893845611,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2010-06-01,Maize (white),actual,39.0,3.6635616461296463,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2010-07-01,Maize (white),actual,41.0,3.713572066704308,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2010-08-01,Maize (white),actual,44.0,3.784189633918261,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2010-09-01,Maize (white),actual,45.0,3.8066624897703196,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2010-10-01,Maize (white),actual,45.0,3.8066624897703196,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2010-11-01,Maize (white),actual,47.0,3.8501476017100584,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2010-12-01,Maize (white),actual,49.0,3.8918202981106265,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2011-01-01,Maize (white),actual,50.0,3.912023005428146,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2011-02-01,Maize (white),actual,51.0,3.9318256327243257,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2011-03-01,Maize (white),actual,52.0,3.9512437185814275,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2011-04-01,Maize (white),actual,54.0,3.9889840465642745,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2011-05-01,Maize (white),actual,57.0,4.04305126783455,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2011-06-01,Maize (white),actual,59.0,4.07753744390572,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2011-07-01,Maize (white),actual,63.0,4.143134726391533,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2011-08-01,Maize (white),actual,63.0,4.143134726391533,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2011-09-01,Maize (white),actual,65.0,4.174387269895637,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2011-10-01,Maize (white),actual,67.0,4.204692619390966,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2011-11-01,Maize (white),actual,65.0,4.174387269895637,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2011-12-01,Maize (white),actual,60.0,4.0943445622221,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2012-01-01,Maize (white),actual,76.0,4.330733340286331,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2012-02-01,Maize (white),actual,76.0,4.330733340286331,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2012-03-01,Maize (white),actual,78.0,4.356708826689592,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2012-04-01,Maize (white),actual,78.24,4.359781025726562,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2012-05-01,Maize (white),actual,78.67,4.365261888341151,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2012-06-01,Maize (white),actual,79.0,4.3694478524670215,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2012-07-01,Maize (white),actual,80.0,4.382026634673881,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2012-08-01,Maize (white),actual,80.0,4.382026634673881,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2012-09-01,Maize (white),actual,80.0,4.382026634673881,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2012-10-01,Maize (white),actual,79.0,4.3694478524670215,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2012-11-01,Maize (white),actual,79.0,4.3694478524670215,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2012-12-01,Maize (white),actual,80.0,4.382026634673881,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2013-01-01,Maize (white),actual,78.0,4.356708826689592,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2013-02-01,Maize (white),actual,78.0,4.356708826689592,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2013-03-01,Maize (white),actual,79.0,4.3694478524670215,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2013-04-01,Maize (white),actual,80.0,4.382026634673881,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2013-05-01,Maize (white),actual,80.0,4.382026634673881,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2013-06-01,Maize (white),actual,78.0,4.356708826689592,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2013-07-01,Maize (white),actual,83.0,4.418840607796598,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2013-08-01,Maize (white),actual,76.0,4.330733340286331,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2013-09-01,Maize (white),actual,67.0,4.204692619390966,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2013-10-01,Maize (white),actual,69.0,4.23410650459726,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2013-11-01,Maize (white),actual,67.0,4.204692619390966,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2013-12-01,Maize (white),actual,64.0,4.1588830833596715,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2014-01-01,Maize (white),actual,60.0,4.0943445622221,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2014-02-01,Maize (white),actual,57.0,4.04305126783455,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2014-03-01,Maize (white),actual,57.0,4.04305126783455,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2014-04-01,Maize (white),actual,56.0,4.02535169073515,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2014-05-01,Maize (white),actual,56.0,4.02535169073515,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2014-06-01,Maize (white),actual,57.0,4.04305126783455,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2014-07-01,Maize (white),actual,59.0,4.07753744390572,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2014-08-01,Maize (white),actual,61.0,4.110873864173311,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2014-09-01,Maize (white),actual,63.0,4.143134726391533,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2014-10-01,Maize (white),actual,66.0,4.189654742026425,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2014-11-01,Maize (white),actual,64.0,4.1588830833596715,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2014-12-01,Maize (white),actual,60.0,4.0943445622221,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2015-01-01,Maize (white),actual,66.0,4.189654742026425,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2015-02-01,Maize (white),actual,66.0,4.189654742026425,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2015-03-01,Maize (white),actual,68.0,4.219507705176107,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2015-04-01,Maize (white),actual,68.0,4.219507705176107,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2015-05-01,Maize (white),actual,65.0,4.174387269895637,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2015-06-01,Maize (white),actual,65.0,4.174387269895637,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2015-07-01,Maize (white),actual,67.0,4.204692619390966,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2015-08-01,Maize (white),actual,68.0,4.219507705176107,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2015-09-01,Maize (white),actual,65.0,4.174387269895637,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2015-10-01,Maize (white),actual,65.0,4.174387269895637,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2015-11-01,Maize (white),actual,66.0,4.189654742026425,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2015-12-01,Maize (white),actual,65.0,4.174387269895637,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2016-01-01,Maize (white),actual,60.0,4.0943445622221,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2016-02-01,Maize (white),actual,61.0,4.110873864173311,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2016-03-01,Maize (white),actual,62.0,4.127134385045092,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2016-05-01,Maize (white),actual,65.0,4.174387269895637,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2016-06-01,Maize (white),actual,66.0,4.189654742026425,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2016-07-01,Maize (white),actual,66.0,4.189654742026425,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2016-08-01,Maize (white),actual,64.0,4.1588830833596715,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2016-09-01,Maize (white),actual,46.6,3.8416005411316,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2016-10-01,Maize (white),actual,63.0,4.143134726391533,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2016-11-01,Maize (white),actual,65.0,4.174387269895637,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2016-12-01,Maize (white),actual,66.0,4.189654742026425,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2017-01-01,Maize (white),actual,66.0,4.189654742026425,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2017-02-01,Maize (white),actual,64.0,4.1588830833596715,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2017-03-01,Maize (white),actual,68.6,4.22829253473184,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2017-04-01,Maize (white),actual,65.0,4.174387269895637,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2017-05-01,Maize (white),actual,64.0,4.1588830833596715,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2017-06-01,Maize (white),actual,66.0,4.189654742026425,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2017-07-01,Maize (white),actual,66.0,4.189654742026425,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2017-08-01,Maize (white),actual,67.0,4.204692619390966,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2017-09-01,Maize (white),actual,70.0,4.248495242049359,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2017-10-01,Maize (white),actual,70.0,4.248495242049359,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2017-11-01,Maize (white),actual,65.0,4.174387269895637,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2017-12-01,Maize (white),actual,67.0,4.204692619390966,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2018-01-01,Maize (white),actual,67.5,4.212127597878484,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2018-02-01,Maize (white),actual,67.0,4.204692619390966,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2018-03-01,Maize (white),actual,65.0,4.174387269895637,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2018-04-01,Maize (white),actual,63.0,4.143134726391533,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2018-05-01,Maize (white),actual,66.0,4.189654742026425,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2018-06-01,Maize (white),actual,64.0,4.1588830833596715,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2018-07-01,Maize (white),actual,63.0,4.143134726391533,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2018-08-01,Maize (white),actual,64.0,4.1588830833596715,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2018-09-01,Maize (white),actual,67.0,4.204692619390966,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2018-10-01,Maize (white),actual,67.0,4.204692619390966,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2018-11-01,Maize (white),actual,65.0,4.174387269895637,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2018-12-01,Maize (white),actual,68.0,4.219507705176107,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2019-01-01,Maize (white),actual,68.0,4.219507705176107,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2019-02-01,Maize (white),actual,70.0,4.248495242049359,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2019-03-01,Maize (white),actual,75.0,4.31748811353631,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2019-04-01,Maize (white),actual,74.0,4.30406509320417,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2019-05-01,Maize (white),actual,75.0,4.31748811353631,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2019-06-01,Maize (white),actual,75.0,4.31748811353631,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2019-07-01,Maize (white),actual,76.9,4.3425058765115985,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2019-08-01,Maize (white),actual,80.0,4.382026634673881,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2019-09-01,Maize (white),actual,81.8,4.404277243608702,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2019-10-01,Maize (white),actual,80.0,4.382026634673881,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2019-11-01,Maize (white),actual,85.0,4.442651256490317,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2019-12-01,Maize (white),actual,80.0,4.382026634673881,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2020-01-01,Maize (white),actual,80.0,4.382026634673881,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2020-02-01,Maize (white),actual,79.0,4.3694478524670215,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2020-03-01,Maize (white),actual,77.0,4.343805421853684,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2020-04-01,Maize (white),actual,81.0,4.394449154672439,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2020-05-01,Maize (white),actual,82.0,4.406719247264253,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2020-06-01,Maize (white),actual,82.0,4.406719247264253,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2020-07-01,Maize (white),actual,81.0,4.394449154672439,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2020-08-01,Maize (white),actual,82.0,4.406719247264253,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2020-09-01,Maize (white),actual,84.0,4.430816798843313,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2020-10-01,Maize (white),actual,82.0,4.406719247264253,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2020-11-01,Maize (white),actual,83.0,4.418840607796598,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2020-12-01,Maize (white),actual,82.0,4.406719247264253,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2024-09-01,"Maize (white, dry)",actual,100.0,4.605170185988092,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2025-09-01,"Maize (white, dry)",actual,117.0,4.762173934797756,182,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,2025-12-01,"Maize (white, dry)",actual,100.0,4.605170185988092,182,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2006-01-01,Maize (white),actual,21.0,3.044522437723423,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2006-02-01,Maize (white),actual,22.0,3.091042453358316,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2006-03-01,Maize (white),actual,22.0,3.091042453358316,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2006-04-01,Maize (white),actual,24.0,3.1780538303479458,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2006-05-01,Maize (white),actual,22.0,3.091042453358316,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2006-06-01,Maize (white),actual,20.0,2.995732273553991,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2006-07-01,Maize (white),actual,21.0,3.044522437723423,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2006-08-01,Maize (white),actual,22.0,3.091042453358316,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2006-09-01,Maize (white),actual,20.0,2.995732273553991,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2006-10-01,Maize (white),actual,21.0,3.044522437723423,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2006-11-01,Maize (white),actual,20.0,2.995732273553991,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2006-12-01,Maize (white),actual,20.0,2.995732273553991,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2007-01-01,Maize (white),actual,16.0,2.772588722239781,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2007-02-01,Maize (white),actual,16.0,2.772588722239781,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2007-03-01,Maize (white),actual,14.0,2.6390573296152584,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2007-04-01,Maize (white),actual,12.0,2.4849066497880004,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2007-05-01,Maize (white),actual,15.0,2.70805020110221,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2007-06-01,Maize (white),actual,15.0,2.70805020110221,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2007-07-01,Maize (white),actual,15.0,2.70805020110221,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2007-08-01,Maize (white),actual,15.0,2.70805020110221,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2007-09-01,Maize (white),actual,18.0,2.8903717578961645,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2007-10-01,Maize (white),actual,15.0,2.70805020110221,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2007-11-01,Maize (white),actual,18.0,2.8903717578961645,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2007-12-01,Maize (white),actual,23.0,3.1354942159291497,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2008-01-01,Maize (white),actual,22.0,3.091042453358316,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2008-02-01,Maize (white),actual,23.0,3.1354942159291497,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2008-03-01,Maize (white),actual,24.0,3.1780538303479458,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2008-04-01,Maize (white),actual,26.0,3.258096538021482,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2008-05-01,Maize (white),actual,27.0,3.295836866004329,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2008-06-01,Maize (white),actual,27.0,3.295836866004329,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2008-07-01,Maize (white),actual,29.0,3.367295829986474,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2008-08-01,Maize (white),actual,30.0,3.4011973816621555,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2008-09-01,Maize (white),actual,31.0,3.4339872044851463,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2008-10-01,Maize (white),actual,32.0,3.4657359027997265,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2008-11-01,Maize (white),actual,42.0,3.7376696182833684,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2008-12-01,Maize (white),actual,42.0,3.7376696182833684,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2009-01-01,Maize (white),actual,44.0,3.784189633918261,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2009-02-01,Maize (white),actual,42.0,3.7376696182833684,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2009-03-01,Maize (white),actual,42.0,3.7376696182833684,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2009-04-01,Maize (white),actual,44.0,3.784189633918261,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2009-05-01,Maize (white),actual,46.0,3.828641396489095,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2009-06-01,Maize (white),actual,45.0,3.8066624897703196,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2009-07-01,Maize (white),actual,47.5,3.8607297110405954,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2009-08-01,Maize (white),actual,42.5,3.7495040759303713,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2009-09-01,Maize (white),actual,43.0,3.7612001156935624,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2009-10-01,Maize (white),actual,43.0,3.7612001156935624,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2009-11-01,Maize (white),actual,43.0,3.7612001156935624,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2009-12-01,Maize (white),actual,43.0,3.7612001156935624,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2010-01-01,Maize (white),actual,42.5,3.7495040759303713,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2010-02-01,Maize (white),actual,42.5,3.7495040759303713,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2010-03-01,Maize (white),actual,38.0,3.6375861597263857,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2010-04-01,Maize (white),actual,33.0,3.4965075614664802,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2010-05-01,Maize (white),actual,32.5,3.481240089335692,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2010-06-01,Maize (white),actual,33.0,3.4965075614664802,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2010-07-01,Maize (white),actual,32.5,3.481240089335692,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2010-08-01,Maize (white),actual,32.0,3.4657359027997265,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2010-09-01,Maize (white),actual,32.0,3.4657359027997265,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2010-10-01,Maize (white),actual,30.0,3.4011973816621555,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2010-11-01,Maize (white),actual,32.0,3.4657359027997265,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2010-12-01,Maize (white),actual,32.0,3.4657359027997265,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2011-01-01,Maize (white),actual,38.0,3.6375861597263857,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2011-02-01,Maize (white),actual,36.0,3.58351893845611,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2011-03-01,Maize (white),actual,36.0,3.58351893845611,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2011-04-01,Maize (white),actual,44.0,3.784189633918261,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2011-05-01,Maize (white),actual,44.6,3.7977338590260183,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2011-06-01,Maize (white),actual,45.6,3.8199077165203406,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2011-07-01,Maize (white),actual,53.0,3.970291913552122,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2011-08-01,Maize (white),actual,59.16,4.080245637842599,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2011-09-01,Maize (white),actual,62.22,4.130676491469491,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2012-01-01,Maize (white),actual,50.9,3.929862923556477,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2012-02-01,Maize (white),actual,44.1,3.7864597824528,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2012-03-01,Maize (white),actual,49.12,3.894266283838887,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2012-04-01,Maize (white),actual,50.54,3.922765101960048,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2012-05-01,Maize (white),actual,44.5,3.7954891891721947,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2012-06-01,Maize (white),actual,52.94,3.9691591967989552,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2012-07-01,Maize (white),actual,50.12,3.9144201300278674,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2012-08-01,Maize (white),actual,51.6,3.9435216724875173,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2012-09-01,Maize (white),actual,51.2,3.9357395320454622,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2012-10-01,Maize (white),actual,51.7,3.9454577815143836,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2012-11-01,Maize (white),actual,51.8,3.9473901492654373,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2012-12-01,Maize (white),actual,50.4,3.919991175077323,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2013-01-01,Maize (white),actual,53.4,3.977810745966149,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2013-02-01,Maize (white),actual,47.5,3.8607297110405954,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2013-04-01,Maize (white),actual,47.6,3.8628327612373745,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2013-05-01,Maize (white),actual,50.3,3.9180050771056933,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2013-06-01,Maize (white),actual,45.0,3.8066624897703196,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2013-07-01,Maize (white),actual,50.5,3.9219733362813143,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2013-08-01,Maize (white),actual,50.4,3.919991175077323,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2013-09-01,Maize (white),actual,43.75,3.7784916128036232,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2013-10-01,Maize (white),actual,52.38,3.958524839079566,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2013-11-01,Maize (white),actual,55.34,4.01349597435878,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2013-12-01,Maize (white),actual,56.77,4.039008017182635,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2014-01-01,Maize (white),actual,53.36,3.977061401607368,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2014-02-01,Maize (white),actual,50.96,3.931041011263908,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2014-03-01,Maize (white),actual,48.16,3.8745288010005656,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2014-04-01,Maize (white),actual,44.7,3.7999735016195233,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2014-05-01,Maize (white),actual,46.67,3.8431015599617244,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2014-06-01,Maize (white),actual,51.5,3.9415818076696905,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2014-07-01,Maize (white),actual,49.6,3.903990833730882,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2014-08-01,Maize (white),actual,53.6,3.9815490680767565,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2014-09-01,Maize (white),actual,49.1,3.893859034800475,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2014-10-01,Maize (white),actual,51.2,3.9357395320454622,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2014-11-01,Maize (white),actual,50.7,3.9259259105971376,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2014-12-01,Maize (white),actual,48.8,3.8877303128591016,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2015-01-01,Maize (white),actual,48.9,3.8897773964808264,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2015-02-01,Maize (white),actual,52.1,3.9531649487593215,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2015-03-01,Maize (white),actual,49.4,3.899950424193877,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2015-04-01,Maize (white),actual,48.4,3.879499813722586,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2015-05-01,Maize (white),actual,48.8,3.8877303128591016,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2015-06-01,Maize (white),actual,49.2,3.8958936234982624,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2015-07-01,Maize (white),actual,51.3,3.937690752176724,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2015-08-01,Maize (white),actual,50.3,3.9180050771056933,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2015-09-01,Maize (white),actual,51.4,3.9396381724611196,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2015-10-01,Maize (white),actual,51.6,3.9435216724875173,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2015-12-01,Maize (white),actual,51.2,3.9357395320454622,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2016-01-01,Maize (white),actual,48.0,3.871201010907891,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2016-02-01,Maize (white),actual,47.3,3.856510295497887,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2016-03-01,Maize (white),actual,47.7,3.8649313978942956,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2016-05-01,Maize (white),actual,43.0,3.7612001156935624,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2016-06-01,Maize (white),actual,43.9,3.7819143200811256,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2016-07-01,Maize (white),actual,42.4,3.7471483622379123,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2016-08-01,Maize (white),actual,42.7,3.754198920234579,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2016-09-01,Maize (white),actual,43.3,3.768152635008444,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2016-10-01,Maize (white),actual,46.5,3.8394523125933104,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2016-11-01,Maize (white),actual,45.8,3.824284091120139,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2016-12-01,Maize (white),actual,45.5,3.817712325956905,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2017-01-01,Maize (white),actual,46.7,3.8437441646748516,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2017-02-01,Maize (white),actual,47.0,3.8501476017100584,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2017-03-01,Maize (white),actual,46.6,3.8416005411316,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2017-04-01,Maize (white),actual,52.9,3.9684033388642534,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2017-05-01,Maize (white),actual,47.0,3.8501476017100584,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2017-06-01,Maize (white),actual,49.0,3.8918202981106265,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2017-07-01,Maize (white),actual,51.0,3.9318256327243257,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2017-08-01,Maize (white),actual,52.0,3.9512437185814275,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2017-09-01,Maize (white),actual,53.0,3.970291913552122,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2017-10-01,Maize (white),actual,49.0,3.8918202981106265,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2017-11-01,Maize (white),actual,48.0,3.871201010907891,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2017-12-01,Maize (white),actual,50.0,3.912023005428146,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2018-01-01,Maize (white),actual,52.0,3.9512437185814275,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2018-02-01,Maize (white),actual,53.0,3.970291913552122,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2018-03-01,Maize (white),actual,52.0,3.9512437185814275,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2018-04-01,Maize (white),actual,53.0,3.970291913552122,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2018-05-01,Maize (white),actual,48.0,3.871201010907891,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2018-06-01,Maize (white),actual,45.0,3.8066624897703196,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2018-07-01,Maize (white),actual,41.0,3.713572066704308,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2018-08-01,Maize (white),actual,39.0,3.6635616461296463,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2018-09-01,Maize (white),actual,41.0,3.713572066704308,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2018-10-01,Maize (white),actual,42.0,3.7376696182833684,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2018-11-01,Maize (white),actual,44.0,3.784189633918261,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2018-12-01,Maize (white),actual,43.0,3.7612001156935624,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2019-01-01,Maize (white),actual,41.0,3.713572066704308,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2019-02-01,Maize (white),actual,44.0,3.784189633918261,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2019-03-01,Maize (white),actual,47.0,3.8501476017100584,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2019-04-01,Maize (white),actual,49.0,3.8918202981106265,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2019-05-01,Maize (white),actual,50.0,3.912023005428146,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2019-06-01,Maize (white),actual,47.0,3.8501476017100584,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2019-07-01,Maize (white),actual,46.0,3.828641396489095,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2019-08-01,Maize (white),actual,46.8,3.845883202923601,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2019-09-01,Maize (white),actual,46.5,3.8394523125933104,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2019-10-01,Maize (white),actual,50.0,3.912023005428146,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2019-11-01,Maize (white),actual,49.0,3.8918202981106265,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2019-12-01,Maize (white),actual,45.0,3.8066624897703196,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2020-03-01,Maize (white),actual,43.0,3.7612001156935624,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2020-05-01,Maize (white),actual,48.0,3.871201010907891,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2020-06-01,Maize (white),actual,46.0,3.828641396489095,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2020-07-01,Maize (white),actual,47.0,3.8501476017100584,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2020-08-01,Maize (white),actual,45.0,3.8066624897703196,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2020-09-01,Maize (white),actual,45.0,3.8066624897703196,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2020-10-01,Maize (white),actual,44.0,3.784189633918261,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2020-11-01,Maize (white),actual,44.0,3.784189633918261,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2020-12-01,Maize (white),actual,47.0,3.8501476017100584,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2023-12-01,"Maize (white, dry)",actual,70.0,4.248495242049359,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2024-03-01,"Maize (white, dry)",actual,57.0,4.04305126783455,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2024-06-01,"Maize (white, dry)",actual,50.0,3.912023005428146,175,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,2024-09-01,"Maize (white, dry)",actual,87.0,4.465908118654584,175,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2021-01-01,Maize,aggregate,47.5,3.8607297110405954,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2021-02-01,Maize,aggregate,40.62,3.7042605561522386,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2021-03-01,Maize,aggregate,40.93,3.7118632905043114,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2021-04-01,Maize,aggregate,40.94,3.7121075802331434,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2021-05-01,Maize,aggregate,40.15,3.6926224403927708,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2021-06-01,Maize,aggregate,43.97,3.7835075831927187,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2021-07-01,Maize,aggregate,44.24,3.7896293572140793,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2021-08-01,Maize,aggregate,40.66,3.7052448082002005,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2021-09-01,Maize,aggregate,42.92,3.759337917762498,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2021-10-01,Maize,aggregate,42.5,3.7495040759303713,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2021-11-01,Maize,aggregate,36.67,3.6019589820832345,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2021-12-01,Maize,aggregate,47.5,3.8607297110405954,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2022-01-01,Maize,aggregate,47.33,3.8571443439181565,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2022-02-01,Maize,aggregate,46.35,3.836221292011864,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2023-01-01,Maize,aggregate,65.0,4.174387269895637,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2023-02-01,Maize,aggregate,60.0,4.0943445622221,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2023-03-01,Maize,aggregate,60.0,4.0943445622221,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2023-05-01,Maize,aggregate,80.0,4.382026634673881,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2023-06-01,Maize,aggregate,84.0,4.430816798843313,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2023-07-01,Maize,aggregate,80.94,4.393708139447719,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2023-08-01,Maize,aggregate,70.0,4.248495242049359,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2023-09-01,Maize,aggregate,65.0,4.174387269895637,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2023-10-01,Maize,aggregate,70.0,4.248495242049359,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2023-11-01,Maize,aggregate,63.12,4.145037676537619,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2023-12-01,Maize,aggregate,67.0,4.204692619390966,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2024-01-01,Maize,aggregate,70.0,4.248495242049359,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2024-02-01,Maize,aggregate,70.0,4.248495242049359,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2024-03-01,Maize,aggregate,60.0,4.0943445622221,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2024-04-01,Maize,aggregate,51.67,3.9448773422990935,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2024-05-01,Maize,aggregate,51.67,3.9448773422990935,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2024-06-01,Maize,aggregate,60.0,4.0943445622221,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2024-07-01,Maize,aggregate,50.0,3.912023005428146,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2024-08-01,Maize,aggregate,40.0,3.6888794541139363,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2024-09-01,Maize,aggregate,42.5,3.7495040759303713,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2024-10-01,Maize,aggregate,43.33,3.768845235751818,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2024-11-01,Maize,aggregate,55.0,4.007333185232471,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2024-12-01,Maize,aggregate,48.75,3.886705197443856,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2025-01-01,Maize,aggregate,50.0,3.912023005428146,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2025-02-01,Maize,aggregate,50.0,3.912023005428146,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2025-03-01,Maize,aggregate,58.33,4.066116540765546,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2025-05-01,Maize,aggregate,63.33,4.148359150528339,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2025-06-01,Maize,aggregate,57.5,4.051784947803305,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2025-07-01,Maize,aggregate,60.0,4.0943445622221,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2025-08-01,Maize,aggregate,70.0,4.248495242049359,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2025-09-01,Maize,aggregate,51.67,3.9448773422990935,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2025-10-01,Maize,aggregate,52.86,3.967646909176143,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2025-11-01,Maize,aggregate,66.19,4.1925293941308315,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2025-12-01,"Maize (white, dry)",actual,53.0,3.970291913552122,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2026-03-01,Maize,aggregate,50.0,3.912023005428146,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2026-04-01,Maize,aggregate,56.67,4.037244970181528,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2026-06-01,Maize,aggregate,53.33,3.9764990246125107,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2026-07-01,Maize,aggregate,50.0,3.912023005428146,53,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,2026-08-01,Maize,aggregate,53.89,3.9869449319454056,53,1
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2021-02-01,Maize,aggregate,45.0,3.8066624897703196,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2021-03-01,Maize,aggregate,41.67,3.7297814454343623,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2021-04-01,Maize,aggregate,48.08,3.872866290226952,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2021-05-01,Maize,aggregate,40.0,3.6888794541139363,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2021-06-01,Maize,aggregate,41.76,3.731938943574383,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2021-07-01,Maize,aggregate,56.36,4.03175968703048,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2021-08-01,Maize,aggregate,47.5,3.8607297110405954,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2021-09-01,Maize,aggregate,45.0,3.8066624897703196,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2021-12-01,Maize,aggregate,25.0,3.2188758248682006,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2022-01-01,Maize,aggregate,50.0,3.912023005428146,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2022-02-01,Maize,aggregate,60.0,4.0943445622221,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2023-01-01,Maize,aggregate,66.67,4.199755076629969,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2023-04-01,Maize,aggregate,87.5,4.471638793363569,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2023-05-01,Maize,aggregate,80.0,4.382026634673881,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2023-06-01,Maize,aggregate,80.0,4.382026634673881,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2023-07-01,Maize,aggregate,90.0,4.499809670330265,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2023-09-01,Maize,aggregate,60.0,4.0943445622221,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2023-10-01,Maize,aggregate,90.0,4.499809670330265,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2023-11-01,Maize,aggregate,78.12,4.358246106008478,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2023-12-01,Maize,aggregate,60.0,4.0943445622221,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2024-01-01,Maize,aggregate,65.0,4.174387269895637,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2024-03-01,Maize,aggregate,90.0,4.499809670330265,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2024-04-01,Maize,aggregate,60.0,4.0943445622221,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2024-05-01,Maize,aggregate,65.0,4.174387269895637,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2024-06-01,"Maize (white, dry)",actual,66.0,4.189654742026425,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2024-07-01,Maize,aggregate,80.0,4.382026634673881,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2024-09-01,"Maize (white, dry)",actual,53.0,3.970291913552122,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2024-10-01,Maize,aggregate,60.0,4.0943445622221,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2024-11-01,Maize,aggregate,60.0,4.0943445622221,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2024-12-01,Maize,aggregate,55.0,4.007333185232471,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2025-02-01,Maize,aggregate,70.0,4.248495242049359,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2025-03-01,Maize,aggregate,85.0,4.442651256490317,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2025-06-01,"Maize (white, dry)",actual,70.0,4.248495242049359,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2025-08-01,Maize,aggregate,80.0,4.382026634673881,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2025-09-01,Maize,aggregate,60.0,4.0943445622221,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2025-10-01,Maize,aggregate,60.0,4.0943445622221,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2025-11-01,Maize,aggregate,62.59,4.13660552093661,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2026-03-01,Maize,aggregate,50.0,3.912023005428146,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2026-04-01,Maize,aggregate,56.67,4.037244970181528,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2026-06-01,Maize,aggregate,55.0,4.007333185232471,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2026-07-01,Maize,aggregate,55.0,4.007333185232471,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2026-08-01,Maize,aggregate,56.67,4.037244970181528,43,0
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,2026-09-01,Maize,aggregate,60.0,4.0943445622221,43,0
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2021-01-01,Maize,aggregate,45.0,3.8066624897703196,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2021-02-01,Maize,aggregate,47.08,3.851848282392076,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2021-03-01,Maize,aggregate,37.71,3.6299253112702656,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2021-04-01,Maize,aggregate,40.98,3.7130841428107537,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2021-05-01,Maize,aggregate,39.33,3.671987586443718,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2021-06-01,Maize,aggregate,35.5,3.56953269648137,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2021-07-01,Maize,aggregate,43.82,3.7800903341673204,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2021-08-01,Maize,aggregate,43.92,3.7823697972012753,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2021-09-01,Maize,aggregate,37.83,3.6331024386449378,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2021-10-01,Maize,aggregate,35.33,3.5647324613710536,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2021-11-01,Maize,aggregate,47.5,3.8607297110405954,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2021-12-01,Maize,aggregate,40.0,3.6888794541139363,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2022-01-01,Maize,aggregate,50.0,3.912023005428146,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2022-02-01,Maize,aggregate,47.31,3.8567216896430567,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2023-01-01,Maize,aggregate,73.33,4.294969802105708,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2023-02-01,Maize,aggregate,67.22,4.20797082229696,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2023-03-01,Maize,aggregate,75.0,4.31748811353631,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2023-05-01,Maize,aggregate,92.5,4.52720864451838,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2023-06-01,Maize,aggregate,75.0,4.31748811353631,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2023-07-01,Maize,aggregate,93.13,4.533996366533566,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2023-08-01,Maize,aggregate,80.0,4.382026634673881,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2023-09-01,Maize,aggregate,76.67,4.339510497570803,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2023-11-01,Maize,aggregate,72.73,4.286753954166449,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2023-12-01,Maize,aggregate,60.0,4.0943445622221,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2024-01-01,Maize,aggregate,66.67,4.199755076629969,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2024-03-01,Maize,aggregate,75.0,4.31748811353631,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2024-04-01,Maize,aggregate,70.0,4.248495242049359,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2024-05-01,Maize,aggregate,60.0,4.0943445622221,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2024-06-01,Maize,aggregate,50.0,3.912023005428146,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2024-07-01,Maize,aggregate,50.0,3.912023005428146,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2024-08-01,Maize,aggregate,50.0,3.912023005428146,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2024-09-01,Maize,aggregate,55.0,4.007333185232471,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2024-11-01,Maize,aggregate,50.0,3.912023005428146,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2024-12-01,Maize,aggregate,55.5,4.0163830207523885,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2025-01-01,Maize,aggregate,43.33,3.768845235751818,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2025-02-01,Maize,aggregate,50.0,3.912023005428146,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2025-03-01,Maize,aggregate,60.0,4.0943445622221,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2025-05-01,Maize,aggregate,60.0,4.0943445622221,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2025-06-01,Maize,aggregate,60.0,4.0943445622221,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2025-07-01,Maize,aggregate,57.5,4.051784947803305,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2025-08-01,Maize,aggregate,70.0,4.248495242049359,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2025-09-01,Maize,aggregate,56.67,4.037244970181528,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2025-11-01,Maize,aggregate,65.0,4.174387269895637,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2025-12-01,"Maize (white, dry)",actual,53.0,3.970291913552122,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2026-03-01,Maize,aggregate,50.0,3.912023005428146,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2026-04-01,Maize,aggregate,53.33,3.9764990246125107,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2026-06-01,Maize,aggregate,52.5,3.960813169597578,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2026-07-01,Maize,aggregate,53.33,3.9764990246125107,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2026-08-01,Maize,aggregate,55.93,4.024100908833496,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2026-09-01,Maize,aggregate,47.5,3.8607297110405954,51,1
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,2026-10-01,Maize,aggregate,47.5,3.8607297110405954,51,1
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2021-01-01,Maize,aggregate,45.0,3.8066624897703196,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2021-02-01,Maize,aggregate,37.5,3.624340932976365,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2021-03-01,Maize,aggregate,46.18,3.8325468039263493,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2021-04-01,Maize,aggregate,41.17,3.7177098357818132,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2021-05-01,Maize,aggregate,40.0,3.6888794541139363,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2021-06-01,Maize,aggregate,50.0,3.912023005428146,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2021-07-01,Maize,aggregate,50.0,3.912023005428146,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2021-08-01,Maize,aggregate,47.5,3.8607297110405954,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2021-09-01,Maize,aggregate,45.0,3.8066624897703196,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2021-11-01,Maize,aggregate,45.0,3.8066624897703196,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2022-01-01,Maize,aggregate,47.17,3.8537580972961702,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2022-02-01,Maize,aggregate,36.85,3.6068556186353455,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2023-01-01,Maize,aggregate,77.5,4.350277936359301,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2023-02-01,Maize,aggregate,69.44,4.240463070352095,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2023-03-01,Maize,aggregate,85.0,4.442651256490317,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2023-05-01,Maize,aggregate,90.0,4.499809670330265,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2023-07-01,Maize,aggregate,80.0,4.382026634673881,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2023-11-01,Maize,aggregate,65.0,4.174387269895637,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2023-12-01,"Maize (white, dry)",actual,79.0,4.3694478524670215,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2024-03-01,"Maize (white, dry)",actual,64.0,4.1588830833596715,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2024-04-01,Maize,aggregate,60.0,4.0943445622221,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2024-06-01,Maize,aggregate,50.0,3.912023005428146,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2024-07-01,Maize,aggregate,50.0,3.912023005428146,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2024-08-01,Maize,aggregate,40.0,3.6888794541139363,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2024-09-01,Maize,aggregate,40.0,3.6888794541139363,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2024-10-01,Maize,aggregate,55.0,4.007333185232471,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2024-12-01,Maize,aggregate,61.67,4.1217975890034015,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2025-01-01,Maize,aggregate,55.0,4.007333185232471,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2025-02-01,Maize,aggregate,50.0,3.912023005428146,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2025-03-01,Maize,aggregate,60.0,4.0943445622221,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2025-05-01,Maize,aggregate,62.5,4.135166556742356,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2025-06-01,Maize,aggregate,60.0,4.0943445622221,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2025-07-01,Maize,aggregate,60.0,4.0943445622221,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2025-08-01,Maize,aggregate,66.67,4.199755076629969,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2025-09-01,Maize,aggregate,60.0,4.0943445622221,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2025-11-01,Maize,aggregate,60.0,4.0943445622221,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2025-12-01,"Maize (white, dry)",actual,60.0,4.0943445622221,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2026-03-01,Maize,aggregate,50.0,3.912023005428146,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2026-06-01,Maize,aggregate,41.67,3.7297814454343623,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2026-07-01,Maize,aggregate,50.0,3.912023005428146,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2026-08-01,Maize,aggregate,50.0,3.912023005428146,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2026-09-01,Maize,aggregate,55.0,4.007333185232471,43,0
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,2026-10-01,Maize,aggregate,55.0,4.007333185232471,43,0
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2021-02-01,Maize,aggregate,41.67,3.7297814454343623,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2021-03-01,Maize,aggregate,45.08,3.8084386891715756,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2021-04-01,Maize,aggregate,42.0,3.7376696182833684,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2021-05-01,Maize,aggregate,41.11,3.716251400909787,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2021-06-01,Maize,aggregate,45.15,3.8099902798629945,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2021-07-01,Maize,aggregate,43.82,3.7800903341673204,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2021-08-01,Maize,aggregate,45.0,3.8066624897703196,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2021-09-01,Maize,aggregate,45.83,3.8249388985210326,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2021-10-01,Maize,aggregate,41.25,3.71965111278069,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2021-11-01,Maize,aggregate,40.0,3.6888794541139363,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2021-12-01,Maize,aggregate,46.67,3.8431015599617244,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2022-01-01,Maize,aggregate,47.17,3.8537580972961702,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2022-02-01,Maize,aggregate,46.54,3.8403121578741457,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2023-01-01,Maize,aggregate,62.5,4.135166556742356,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2023-02-01,Maize,aggregate,85.56,4.449217884214205,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2023-03-01,Maize,aggregate,70.0,4.248495242049359,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2023-04-01,Maize,aggregate,70.0,4.248495242049359,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2023-05-01,Maize,aggregate,85.0,4.442651256490317,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2023-06-01,Maize,aggregate,40.0,3.6888794541139363,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2023-07-01,Maize,aggregate,78.75,4.366278277705742,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2023-08-01,Maize,aggregate,70.0,4.248495242049359,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2023-09-01,Maize,aggregate,80.0,4.382026634673881,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2023-10-01,Maize,aggregate,70.0,4.248495242049359,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2023-11-01,Maize,aggregate,63.54,4.15166962884137,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2023-12-01,Maize,aggregate,61.67,4.1217975890034015,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2024-01-01,Maize,aggregate,70.0,4.248495242049359,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2024-03-01,Maize,aggregate,70.0,4.248495242049359,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2024-04-01,Maize,aggregate,55.0,4.007333185232471,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2024-05-01,Maize,aggregate,60.0,4.0943445622221,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2024-06-01,"Maize (white, dry)",actual,65.0,4.174387269895637,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2024-07-01,Maize,aggregate,40.0,3.6888794541139363,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2024-08-01,Maize,aggregate,52.5,3.960813169597578,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2024-09-01,Maize,aggregate,50.0,3.912023005428146,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2024-10-01,Maize,aggregate,45.0,3.8066624897703196,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2024-12-01,Maize,aggregate,50.0,3.912023005428146,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2025-02-01,Maize,aggregate,50.0,3.912023005428146,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2025-03-01,Maize,aggregate,60.0,4.0943445622221,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2025-04-01,Maize,aggregate,57.5,4.051784947803305,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2025-06-01,Maize,aggregate,80.0,4.382026634673881,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2025-07-01,Maize,aggregate,80.0,4.382026634673881,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2025-09-01,Maize,aggregate,55.0,4.007333185232471,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2025-10-01,Maize,aggregate,50.0,3.912023005428146,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2025-11-01,Maize,aggregate,52.59,3.962525987601253,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2025-12-01,"Maize (white, dry)",actual,63.0,4.143134726391533,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2026-03-01,Maize,aggregate,50.0,3.912023005428146,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2026-04-01,Maize,aggregate,60.0,4.0943445622221,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2026-06-01,Maize,aggregate,53.33,3.9764990246125107,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2026-07-01,Maize,aggregate,56.67,4.037244970181528,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2026-08-01,Maize,aggregate,56.67,4.037244970181528,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2026-09-01,Maize,aggregate,60.0,4.0943445622221,51,1
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,2026-10-01,Maize,aggregate,60.0,4.0943445622221,51,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2021-02-01,Maize,aggregate,43.75,3.7784916128036232,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2021-03-01,Maize,aggregate,43.99,3.7839623353606284,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2021-04-01,Maize,aggregate,42.07,3.7393348976024297,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2021-05-01,Maize,aggregate,43.33,3.768845235751818,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2021-06-01,Maize,aggregate,45.24,3.81198165124792,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2021-07-01,Maize,aggregate,42.94,3.759803792450635,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2021-08-01,Maize,aggregate,48.18,3.874943997186725,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2021-09-01,Maize,aggregate,44.17,3.7880458256084353,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2021-10-01,Maize,aggregate,45.75,3.82319179172153,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2021-11-01,Maize,aggregate,46.67,3.8431015599617244,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2021-12-01,Maize,aggregate,50.0,3.912023005428146,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2022-01-01,Maize,aggregate,54.33,3.9950765605634317,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2022-02-01,Maize,aggregate,45.0,3.8066624897703196,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2023-01-01,Maize,aggregate,65.0,4.174387269895637,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2023-02-01,Maize,aggregate,74.48,4.310530632968812,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2023-03-01,Maize,aggregate,65.0,4.174387269895637,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2023-05-01,Maize,aggregate,80.0,4.382026634673881,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2023-06-01,Maize,aggregate,90.0,4.499809670330265,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2023-07-01,Maize,aggregate,84.38,4.435330406696193,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2023-08-01,Maize,aggregate,80.0,4.382026634673881,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2023-09-01,Maize,aggregate,53.33,3.9764990246125107,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2023-10-01,Maize,aggregate,66.0,4.189654742026425,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2023-11-01,Maize,aggregate,57.84,4.057680577850509,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2023-12-01,Maize,aggregate,52.62,3.9630962756121466,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2024-01-01,Maize,aggregate,80.0,4.382026634673881,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2024-03-01,Maize,aggregate,45.0,3.8066624897703196,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2024-04-01,Maize,aggregate,50.0,3.912023005428146,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2024-05-01,Maize,aggregate,53.33,3.9764990246125107,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2024-06-01,Maize,aggregate,50.0,3.912023005428146,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2024-07-01,Maize,aggregate,52.5,3.960813169597578,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2024-08-01,Maize,aggregate,46.67,3.8431015599617244,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2024-09-01,Maize,aggregate,47.5,3.8607297110405954,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2024-10-01,Maize,aggregate,50.0,3.912023005428146,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2024-11-01,Maize,aggregate,55.0,4.007333185232471,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2024-12-01,Maize,aggregate,50.0,3.912023005428146,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2025-01-01,Maize,aggregate,48.33,3.8780524858569927,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2025-02-01,Maize,aggregate,50.0,3.912023005428146,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2025-03-01,Maize,aggregate,62.5,4.135166556742356,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2025-04-01,Maize,aggregate,63.33,4.148359150528339,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2025-05-01,Maize,aggregate,67.5,4.212127597878484,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2025-06-01,Maize,aggregate,56.67,4.037244970181528,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2025-07-01,Maize,aggregate,61.25,4.114963849424837,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2025-08-01,Maize,aggregate,73.33,4.294969802105708,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2025-09-01,"Maize (white, dry)",actual,72.0,4.276666119016055,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2025-10-01,Maize,aggregate,65.0,4.174387269895637,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2025-11-01,Maize,aggregate,58.52,4.069368576151923,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2025-12-01,"Maize (white, dry)",actual,67.0,4.204692619390966,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2026-03-01,Maize,aggregate,65.0,4.174387269895637,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2026-04-01,Maize,aggregate,66.67,4.199755076629969,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2026-06-01,Maize,aggregate,56.88,4.040943785494986,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2026-07-01,Maize,aggregate,53.33,3.9764990246125107,52,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,2026-08-01,Maize,aggregate,52.04,3.9520126536443043,52,1
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2021-02-01,Maize,aggregate,48.12,3.873697891106478,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2021-03-01,Maize,aggregate,45.16,3.810211739281461,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2021-04-01,Maize,aggregate,41.67,3.7297814454343623,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2021-05-01,Maize,aggregate,40.0,3.6888794541139363,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2021-06-01,Maize,aggregate,44.17,3.7880458256084353,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2021-07-01,Maize,aggregate,50.0,3.912023005428146,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2021-08-01,Maize,aggregate,43.33,3.768845235751818,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2021-09-01,Maize,aggregate,37.5,3.624340932976365,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2021-10-01,Maize,aggregate,40.93,3.7118632905043114,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2021-12-01,Maize,aggregate,42.5,3.7495040759303713,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2022-01-01,Maize,aggregate,48.75,3.886705197443856,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2022-02-01,Maize,aggregate,42.69,3.7539647007698704,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2023-01-01,Maize,aggregate,57.5,4.051784947803305,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2023-02-01,Maize,aggregate,60.0,4.0943445622221,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2023-03-01,Maize,aggregate,60.0,4.0943445622221,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2023-05-01,Maize,aggregate,90.0,4.499809670330265,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2023-06-01,Maize,aggregate,90.0,4.499809670330265,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2023-07-01,Maize,aggregate,76.87,4.34211568336104,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2023-08-01,Maize,aggregate,90.0,4.499809670330265,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2023-09-01,Maize,aggregate,100.0,4.605170185988092,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2023-10-01,Maize,aggregate,85.0,4.442651256490317,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2023-11-01,Maize,aggregate,78.44,4.362334001328145,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2023-12-01,Maize,aggregate,71.0,4.2626798770413155,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2024-01-01,Maize,aggregate,70.0,4.248495242049359,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2024-03-01,Maize,aggregate,100.0,4.605170185988092,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2024-04-01,Maize,aggregate,60.0,4.0943445622221,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2024-05-01,Maize,aggregate,66.67,4.199755076629969,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2024-06-01,"Maize (white, dry)",actual,50.0,3.912023005428146,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2024-07-01,Maize,aggregate,70.0,4.248495242049359,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2024-08-01,Maize,aggregate,40.0,3.6888794541139363,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2024-09-01,Maize,aggregate,50.0,3.912023005428146,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2024-12-01,Maize,aggregate,56.67,4.037244970181528,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2025-02-01,Maize,aggregate,53.33,3.9764990246125107,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2025-03-01,Maize,aggregate,61.67,4.1217975890034015,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2025-06-01,Maize,aggregate,65.0,4.174387269895637,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2025-08-01,Maize,aggregate,85.0,4.442651256490317,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2025-10-01,Maize,aggregate,65.0,4.174387269895637,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2025-11-01,Maize,aggregate,53.33,3.9764990246125107,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2025-12-01,"Maize (white, dry)",actual,58.0,4.060443010546419,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2026-03-01,Maize,aggregate,60.0,4.0943445622221,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2026-04-01,Maize,aggregate,70.0,4.248495242049359,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2026-06-01,Maize,aggregate,62.5,4.135166556742356,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2026-07-01,Maize,aggregate,60.0,4.0943445622221,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2026-08-01,Maize,aggregate,58.89,4.07567129695648,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2026-09-01,Maize,aggregate,57.78,4.056642695038089,46,0
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,2026-10-01,Maize,aggregate,60.0,4.0943445622221,46,0
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2021-02-01,Maize,aggregate,41.25,3.71965111278069,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2021-03-01,Maize,aggregate,43.48,3.7723010622530087,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2021-04-01,Maize,aggregate,41.79,3.732657076459824,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2021-05-01,Maize,aggregate,40.5,3.7013019741124933,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2021-06-01,Maize,aggregate,41.07,3.7152779279684673,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2021-07-01,Maize,aggregate,46.04,3.829510583853682,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2021-08-01,Maize,aggregate,43.58,3.774598329516474,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2021-09-01,Maize,aggregate,40.0,3.6888794541139363,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2021-10-01,Maize,aggregate,47.78,3.8666071418976635,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2021-11-01,Maize,aggregate,40.0,3.6888794541139363,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2021-12-01,Maize,aggregate,47.5,3.8607297110405954,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2022-01-01,Maize,aggregate,53.62,3.981922132807813,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2022-02-01,Maize,aggregate,42.77,3.7558369222388173,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2023-01-01,Maize,aggregate,65.0,4.174387269895637,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2023-02-01,Maize,aggregate,87.5,4.471638793363569,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2023-03-01,Maize,aggregate,70.0,4.248495242049359,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2023-04-01,Maize,aggregate,70.0,4.248495242049359,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2023-05-01,Maize,aggregate,95.0,4.553876891600541,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2023-06-01,Maize,aggregate,90.0,4.499809670330265,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2023-07-01,Maize,aggregate,97.5,4.579852378003801,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2023-08-01,Maize,aggregate,80.0,4.382026634673881,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2023-09-01,Maize,aggregate,75.0,4.31748811353631,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2023-10-01,Maize,aggregate,72.5,4.283586561860629,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2023-11-01,Maize,aggregate,72.97,4.290048397777529,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2023-12-01,Maize,aggregate,70.0,4.248495242049359,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2024-01-01,Maize,aggregate,60.0,4.0943445622221,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2024-02-01,Maize,aggregate,66.67,4.199755076629969,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2024-03-01,Maize,aggregate,67.5,4.212127597878484,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2024-04-01,Maize,aggregate,60.0,4.0943445622221,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2024-05-01,Maize,aggregate,60.0,4.0943445622221,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2024-06-01,Maize,aggregate,55.0,4.007333185232471,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2024-07-01,Maize,aggregate,50.0,3.912023005428146,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2024-08-01,Maize,aggregate,52.5,3.960813169597578,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2024-09-01,Maize,aggregate,50.0,3.912023005428146,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2024-10-01,Maize,aggregate,47.5,3.8607297110405954,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2024-11-01,Maize,aggregate,58.33,4.066116540765546,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2024-12-01,Maize,aggregate,60.0,4.0943445622221,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2025-01-01,Maize,aggregate,56.67,4.037244970181528,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2025-02-01,Maize,aggregate,55.0,4.007333185232471,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2025-03-01,Maize,aggregate,55.0,4.007333185232471,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2025-04-01,Maize,aggregate,64.17,4.161535811762424,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2025-05-01,Maize,aggregate,70.0,4.248495242049359,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2025-06-01,Maize,aggregate,63.33,4.148359150528339,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2025-07-01,Maize,aggregate,76.67,4.339510497570803,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2025-08-01,Maize,aggregate,70.0,4.248495242049359,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2025-09-01,Maize,aggregate,66.67,4.199755076629969,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2025-10-01,Maize,aggregate,55.0,4.007333185232471,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2025-11-01,Maize,aggregate,55.0,4.007333185232471,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2025-12-01,"Maize (white, dry)",actual,50.0,3.912023005428146,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2026-03-01,Maize,aggregate,56.0,4.02535169073515,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2026-04-01,Maize,aggregate,73.33,4.294969802105708,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2026-06-01,Maize,aggregate,64.0,4.1588830833596715,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2026-07-01,Maize,aggregate,67.5,4.212127597878484,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2026-08-01,Maize,aggregate,59.9,4.092676505121403,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2026-09-01,Maize,aggregate,65.0,4.174387269895637,56,1
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,2026-10-01,Maize,aggregate,65.0,4.174387269895637,56,1
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2021-02-01,Maize,aggregate,46.25,3.834061463958434,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2021-03-01,Maize,aggregate,47.17,3.8537580972961702,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2021-04-01,Maize,aggregate,41.84,3.7338528197566676,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2021-05-01,Maize,aggregate,37.41,3.6219380483600547,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2021-06-01,Maize,aggregate,41.76,3.731938943574383,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2021-07-01,Maize,aggregate,50.0,3.912023005428146,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2021-08-01,Maize,aggregate,46.89,3.847804433101495,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2021-09-01,Maize,aggregate,45.33,3.813969064952758,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2021-10-01,Maize,aggregate,50.0,3.912023005428146,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2021-12-01,Maize,aggregate,50.0,3.912023005428146,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2022-01-01,Maize,aggregate,44.38,3.792788917504448,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2022-02-01,Maize,aggregate,45.38,3.8150714793516958,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2023-01-01,Maize,aggregate,75.0,4.31748811353631,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2023-02-01,Maize,aggregate,70.0,4.248495242049359,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2023-04-01,Maize,aggregate,90.0,4.499809670330265,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2023-05-01,Maize,aggregate,100.0,4.605170185988092,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2023-06-01,Maize,aggregate,70.0,4.248495242049359,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2023-07-01,Maize,aggregate,91.88,4.520483377820898,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2023-08-01,Maize,aggregate,70.0,4.248495242049359,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2023-09-01,Maize,aggregate,100.0,4.605170185988092,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2023-11-01,Maize,aggregate,70.0,4.248495242049359,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2023-12-01,Maize,aggregate,70.0,4.248495242049359,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2024-02-01,Maize,aggregate,76.25,4.334017415487521,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2024-03-01,Maize,aggregate,50.0,3.912023005428146,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2024-04-01,Maize,aggregate,50.0,3.912023005428146,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2024-05-01,Maize,aggregate,51.67,3.9448773422990935,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2024-07-01,Maize,aggregate,55.0,4.007333185232471,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2024-08-01,Maize,aggregate,65.0,4.174387269895637,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2024-09-01,Maize,aggregate,55.0,4.007333185232471,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2024-10-01,Maize,aggregate,80.0,4.382026634673881,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2024-11-01,Maize,aggregate,50.0,3.912023005428146,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2024-12-01,Maize,aggregate,65.0,4.174387269895637,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2025-02-01,Maize,aggregate,60.0,4.0943445622221,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2025-03-01,Maize,aggregate,75.0,4.31748811353631,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2025-06-01,Maize,aggregate,70.0,4.248495242049359,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2025-08-01,Maize,aggregate,80.0,4.382026634673881,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2025-09-01,Maize,aggregate,70.0,4.248495242049359,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2025-10-01,Maize,aggregate,52.5,3.960813169597578,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2025-11-01,Maize,aggregate,66.11,4.191320021345486,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2025-12-01,"Maize (white, dry)",actual,75.0,4.31748811353631,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2026-03-01,Maize,aggregate,60.0,4.0943445622221,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2026-04-01,Maize,aggregate,66.67,4.199755076629969,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2026-06-01,Maize,aggregate,62.0,4.127134385045092,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2026-07-01,Maize,aggregate,56.67,4.037244970181528,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2026-08-01,Maize,aggregate,56.11,4.0273140497628805,46,0
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,2026-09-01,Maize,aggregate,55.0,4.007333185232471,46,0
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2021-01-01,Maize,aggregate,45.0,3.8066624897703196,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2021-03-01,Maize,aggregate,64.74,4.170379248498098,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2021-04-01,Maize,aggregate,48.75,3.886705197443856,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2021-05-01,Maize,aggregate,49.42,3.900355200560464,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2021-06-01,Maize,aggregate,50.0,3.912023005428146,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2021-07-01,Maize,aggregate,50.65,3.9249392306946924,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2021-08-01,Maize,aggregate,76.37,4.335589948900293,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2021-09-01,Maize,aggregate,65.0,4.174387269895637,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2021-10-01,Maize,aggregate,50.36,3.9191972091761462,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2021-11-01,Maize,aggregate,53.8,3.9852734671677386,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2021-12-01,Maize,aggregate,52.31,3.95718755738252,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2023-01-01,Maize,aggregate,50.0,3.912023005428146,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2023-02-01,Maize,aggregate,50.0,3.912023005428146,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2023-03-01,Maize,aggregate,50.0,3.912023005428146,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2023-04-01,Maize,aggregate,54.38,3.995996439204325,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2023-05-01,Maize,aggregate,50.0,3.912023005428146,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2023-06-01,Maize,aggregate,63.44,4.150094577326593,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2023-07-01,Maize,aggregate,72.75,4.287028906051602,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2023-08-01,Maize,aggregate,74.58,4.311872374750675,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2023-09-01,Maize,aggregate,71.25,4.26619481914876,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2023-10-01,Maize,aggregate,77.5,4.350277936359301,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2023-11-01,Maize,aggregate,80.0,4.382026634673881,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2023-12-01,Maize,aggregate,85.0,4.442651256490317,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2024-01-01,Maize,aggregate,55.0,4.007333185232471,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2024-02-01,Maize,aggregate,53.33,3.9764990246125107,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2024-03-01,Maize,aggregate,56.25,4.029806041084529,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2024-04-01,Maize,aggregate,50.87,3.9292733588346738,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2024-05-01,Maize,aggregate,54.17,3.9921272496698075,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2024-06-01,Maize,aggregate,58.12,4.062509838702082,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2024-07-01,Maize,aggregate,61.76,4.123255905716521,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2024-08-01,Maize,aggregate,66.47,4.19675071805349,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2024-09-01,Maize,aggregate,60.0,4.0943445622221,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2024-11-01,Maize,aggregate,60.0,4.0943445622221,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2025-01-01,Maize,aggregate,60.0,4.0943445622221,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2025-02-01,Maize,aggregate,60.0,4.0943445622221,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2025-03-01,Maize,aggregate,60.0,4.0943445622221,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2025-05-01,Maize,aggregate,60.0,4.0943445622221,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2025-06-01,Maize,aggregate,70.0,4.248495242049359,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2025-09-01,"Maize (white, dry)",actual,63.0,4.143134726391533,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2025-10-01,Maize,aggregate,54.04,3.989724513091998,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2025-11-01,Maize,aggregate,51.52,3.9419700817960983,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2025-12-01,"Maize (white, dry)",actual,60.0,4.0943445622221,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2026-01-01,Maize,aggregate,60.0,4.0943445622221,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2026-02-01,Maize,aggregate,60.0,4.0943445622221,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2026-03-01,Maize,aggregate,59.44,4.084967400409504,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2026-04-01,Maize,aggregate,60.0,4.0943445622221,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2026-05-01,Maize,aggregate,60.0,4.0943445622221,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2026-06-01,Maize,aggregate,60.0,4.0943445622221,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2026-07-01,Maize,aggregate,60.0,4.0943445622221,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2026-08-01,Maize,aggregate,60.0,4.0943445622221,51,1
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,2026-09-01,Maize,aggregate,56.5,4.034240638152395,51,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2021-03-01,Maize,aggregate,58.89,4.07567129695648,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2021-04-01,Maize,aggregate,47.31,3.8567216896430567,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2021-05-01,Maize,aggregate,48.64,3.8844462376579116,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2021-06-01,Maize,aggregate,48.86,3.8889590658295945,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2021-07-01,Maize,aggregate,50.0,3.912023005428146,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2021-08-01,Maize,aggregate,50.85,3.928880122494569,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2021-09-01,Maize,aggregate,51.19,3.935544200469492,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2021-10-01,Maize,aggregate,50.0,3.912023005428146,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2021-11-01,Maize,aggregate,51.97,3.9506666290203505,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2021-12-01,Maize,aggregate,50.0,3.912023005428146,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2023-01-01,Maize,aggregate,64.7,4.169761201506855,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2023-02-01,Maize,aggregate,65.2,4.177459468932607,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2023-03-01,Maize,aggregate,68.21,4.222591181666628,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2023-04-01,Maize,aggregate,70.0,4.248495242049359,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2023-05-01,Maize,aggregate,64.35,4.164336934042136,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2023-06-01,Maize,aggregate,67.18,4.207375584184147,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2023-07-01,Maize,aggregate,67.28,4.208863015664693,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2023-08-01,Maize,aggregate,92.89,4.53141599739943,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2023-09-01,Maize,aggregate,68.33,4.224348908792687,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2023-10-01,Maize,aggregate,68.62,4.228584037430304,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2023-11-01,Maize,aggregate,88.62,4.484357565771344,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2023-12-01,Maize,aggregate,84.73,4.439469730210373,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2024-01-01,Maize,aggregate,75.88,4.3291531450668135,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2024-02-01,Maize,aggregate,75.84,4.328625857946767,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2024-03-01,Maize,aggregate,79.1,4.370712874773608,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2024-04-01,Maize,aggregate,77.21,4.3465289823207245,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2024-05-01,Maize,aggregate,80.0,4.382026634673881,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2024-06-01,Maize,aggregate,77.36,4.348469851145039,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2024-07-01,Maize,aggregate,72.45,4.282896668766692,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2024-08-01,Maize,aggregate,70.0,4.248495242049359,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2024-09-01,Maize,aggregate,70.0,4.248495242049359,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2024-10-01,Maize,aggregate,70.97,4.262257252536892,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2024-11-01,Maize,aggregate,70.0,4.248495242049359,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2024-12-01,Maize,aggregate,70.0,4.248495242049359,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2025-01-01,Maize,aggregate,70.0,4.248495242049359,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2025-02-01,Maize,aggregate,70.3,4.252771798816619,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2025-03-01,Maize,aggregate,70.11,4.250065437218876,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2025-05-01,Maize,aggregate,70.0,4.248495242049359,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2025-06-01,Maize,aggregate,70.0,4.248495242049359,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2025-07-01,Maize,aggregate,70.0,4.248495242049359,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2025-08-01,Maize,aggregate,70.0,4.248495242049359,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2025-09-01,Maize,aggregate,70.0,4.248495242049359,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2025-10-01,Maize,aggregate,67.15,4.206928922969246,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2025-11-01,Maize,aggregate,65.18,4.177152673409416,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2025-12-01,Maize,aggregate,60.0,4.0943445622221,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2026-01-01,Maize,aggregate,66.46,4.196600262926448,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2026-02-01,Maize,aggregate,70.65,4.257738109130536,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2026-03-01,Maize,aggregate,63.96,4.158257887965753,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2026-04-01,Maize,aggregate,67.22,4.20797082229696,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2026-05-01,Maize,aggregate,64.15,4.161224091061645,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2026-06-01,Maize,aggregate,68.33,4.224348908792687,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2026-07-01,Maize,aggregate,68.13,4.221417644785577,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2026-08-01,Maize,aggregate,66.77,4.201253877869777,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2026-09-01,Maize,aggregate,69.2,4.237000862623624,55,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,2026-10-01,Maize,aggregate,70.0,4.248495242049359,55,1

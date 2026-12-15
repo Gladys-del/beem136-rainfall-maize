@@ -13,7 +13,11 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-import statsmodels.formula.api as smf
+import patsy
+# OLS is imported directly instead of via statsmodels.formula.api: that module also loads
+# statsmodels.robust, whose compiled extension is blocked by Windows Application Control on
+# some machines, and this project does not need it.
+from statsmodels.regression.linear_model import OLS
 
 import config
 from utils import save_table
@@ -27,9 +31,10 @@ formula = "log_price ~ " + " + ".join(lags) + " + C(market_id) + C(ym)"
 
 
 def fit(d):
-    groups = pd.factorize(d["market_id"])[0]
-    return smf.ols(formula, data=d).fit(cov_type="cluster", cov_kwds={"groups": groups},
-                                        use_t=True)
+    y, X = patsy.dmatrices(formula, data=d, return_type="dataframe")
+    groups = pd.factorize(d.loc[y.index, "market_id"])[0]
+    return OLS(y.iloc[:, 0], X).fit(cov_type="cluster", cov_kwds={"groups": groups},
+                                    use_t=True)
 
 
 def stars(pv):

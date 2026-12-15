@@ -1,0 +1,20 @@
+market_id,market,admin1,admin2,latitude,longitude,n_months,main_sample
+1851,Marigat (Baringo),Rift Valley,Baringo,0.46,35.96,68,1
+1852,Kilifi,Coast,Kilifi,-3.63,39.85,71,1
+1853,Kajiado,Rift Valley,Kajiado,-1.84,36.79,70,1
+1855,Garissa,North Eastern,Garissa,-0.46,39.65,72,1
+187,Kitui,Eastern,Kitui,-1.37,38.02,180,1
+188,Lodwar (Turkana),Rift Valley,Turkana,3.12,35.6,177,1
+189,Mandera,North Eastern,Mandera,3.94,41.86,182,1
+190,Marsabit,Eastern,Marsabit,2.33,37.98,175,1
+3244,Kalobeyei (Village 1),Rift Valley,Turkana,3.77,34.73,53,1
+3245,Mogadishu (Kakuma),Rift Valley,Turkana,3.72,34.85,43,0
+3246,Kalobeyei (Village 2),Rift Valley,Turkana,3.76,34.75,51,1
+3247,Kalobeyei (Village 3),Rift Valley,Turkana,3.75,34.76,43,0
+3248,Kakuma 2,Rift Valley,Turkana,3.75,34.82,51,1
+3249,Kakuma 4,Rift Valley,Turkana,3.74,34.81,52,1
+3250,HongKong (Kakuma),Rift Valley,Turkana,3.75,34.84,46,0
+3251,Kakuma 3,Rift Valley,Turkana,3.77,34.82,56,1
+3253,Ethiopia (Kakuma),Rift Valley,Turkana,3.72,34.85,46,0
+3254,Hagadera (Daadab),North Eastern,Garissa,0.01,40.37,51,1
+3255,IFO (Daadab),North Eastern,Garissa,0.11,40.32,55,1

@@ -1,0 +1,10 @@
+Step,Rows,Markets
+Raw WFP file (all commodities),29298,227
+Maize grain labels only,4383,207
+Retail prices only,2364,189
+"Unit KG, currency KES",2364,189
+"Positive, non-forecast prices",2364,189
+Market coordinates available,2296,188
+One price per market-month (79 overlapping-label rows dropped),2217,188
+Markets with >= 36 monthly prices (robustness sample),1542,19
+Markets with >= 48 monthly prices (main sample),1364,15
