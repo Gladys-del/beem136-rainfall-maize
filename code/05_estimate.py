@@ -4,57 +4,34 @@
 
 alpha_m: market fixed effects; gamma_t: month fixed effects (absorb national price shocks
 and inflation). Standard errors are clustered by market, with t(G-1) critical values.
-
-CAUTION: with only ~16-20 markets, clustered standard errors are unreliable. The wild
-cluster bootstrap (seed = config.SEED) is the planned fix: see README, 'Project status'.
+With only 15-19 markets these are likely too small: step 6 re-tests the key coefficients
+with a wild cluster bootstrap.
 """
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-import patsy
-# OLS is imported directly instead of via statsmodels.formula.api: that module also loads
-# statsmodels.robust, whose compiled extension is blocked by Windows Application Control on
-# some machines, and this project does not need it.
-from statsmodels.regression.linear_model import OLS
 
 import config
+from models import contrast, fit_fe, stars
 from utils import save_table
 
-np.random.seed(config.SEED)
 p = pd.read_csv(config.DERIVED / "panel.csv", parse_dates=["month"])
 p = p[p["complete_lags"] == 1].copy()
-p["ym"] = p["month"].dt.strftime("%Y-%m")
 lags = [f"z_l{k}" for k in range(config.MAX_LAG + 1)]
-formula = "log_price ~ " + " + ".join(lags) + " + C(market_id) + C(ym)"
-
-
-def fit(d):
-    y, X = patsy.dmatrices(formula, data=d, return_type="dataframe")
-    groups = pd.factorize(d.loc[y.index, "market_id"])[0]
-    return OLS(y.iloc[:, 0], X).fit(cov_type="cluster", cov_kwds={"groups": groups},
-                                    use_t=True)
-
-
-def stars(pv):
-    return "***" if pv < 0.01 else "**" if pv < 0.05 else "*" if pv < 0.10 else ""
-
 
 samples = {"Main (>=48 months)": p[p["main_sample"] == 1],
            "Robustness (>=36 months)": p}
 results, table = {}, {}
 for name, d in samples.items():
-    res = fit(d)
+    res = fit_fe(d, lags)
     results[name] = res
     col = {}
     for v in lags:
         col[v] = f"{res.params[v]:.4f}{stars(res.pvalues[v])}"
         col[v + "_se"] = f"({res.bse[v]:.4f})"
-    R = np.zeros(len(res.params))
-    for v in lags:
-        R[list(res.params.index).index(v)] = 1
-    tt = res.t_test(R)                      # cumulative effect: sum of lags 0..K
+    tt = res.t_test(contrast(res, lags))        # cumulative effect: sum of lags 0..K
     col["cum"] = f"{float(np.squeeze(tt.effect)):.4f}{stars(float(np.squeeze(tt.pvalue)))}"
     col["cum_se"] = f"({float(np.squeeze(tt.sd)):.4f})"
     col["N"] = f"{int(res.nobs)}"
