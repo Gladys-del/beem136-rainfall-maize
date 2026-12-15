@@ -29,13 +29,13 @@ for k in range(config.MAX_LAG + 1):
     lag["market_id"] = lag["market_id"].astype(int)
     feats = feats.merge(lag, on=["market_id", "month"], how="outer")
 
-panel = prices.merge(feats, on=["market_id", "month"], how="left", indicator=True)
+panel = prices.merge(feats, on=["market_id", "month"], how="left")
 lagcols = [f"z_l{k}" for k in range(config.MAX_LAG + 1)]
 panel["complete_lags"] = panel[lagcols].notna().all(axis=1).astype(int)
 
 diag = pd.DataFrame([
     {"Step": "Price observations (robustness sample)", "Rows": len(panel)},
-    {"Step": "...matched to a rainfall record", "Rows": int((panel["_merge"] == "both").sum())},
+    {"Step": "...with rainfall in the same month", "Rows": int(panel["rain_mm"].notna().sum())},
     {"Step": f"...with rainfall lags 0-{config.MAX_LAG} all available",
      "Rows": int(panel["complete_lags"].sum())},
     {"Step": "...of which in main sample",
@@ -44,6 +44,5 @@ diag = pd.DataFrame([
 save_table(diag, "panel_construction", float_format="%.0f")
 print(diag.to_string(index=False))
 
-panel = panel.drop(columns="_merge")
 assert not panel.duplicated(["market_id", "month"]).any()
 panel.to_csv(config.DERIVED / "panel.csv", index=False)
