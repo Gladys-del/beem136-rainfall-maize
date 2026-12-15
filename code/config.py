@@ -49,3 +49,8 @@ def chirps_filename(month) -> str:
 
 
 MAX_LAG = 6                                # rainfall anomaly lags 0..MAX_LAG months
+
+# ---- Inference and robustness ------------------------------------------------
+BOOT_REPS = 9999                           # wild cluster bootstrap replications
+BOOT_BATCH = 500                           # replications processed at a time (memory)
+POST_START = "2015-01-01"                  # robustness: drop the sparse early years
