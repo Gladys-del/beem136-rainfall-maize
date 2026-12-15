@@ -12,7 +12,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 STEPS = ["00_download_data.py", "01_clean_prices.py", "02_extract_rainfall.py",
-         "03_build_panel.py", "04_descriptives.py", "05_estimate.py"]
+         "03_build_panel.py", "04_descriptives.py", "05_estimate.py", "06_bootstrap.py",
+         "07_smooth_lags.py", "08_robustness.py"]
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--skip-download", action="store_true")
