@@ -1,0 +1,467 @@
+\documentclass[11pt,a4paper]{article}
+
+% ---------------------------------------------------------------------------
+% Where the code outputs live, relative to this file. If you compile somewhere
+% else (e.g. Overleaf with paper.tex at the project root), change this one line.
+\newcommand{\outdir}{../output}
+% ---------------------------------------------------------------------------
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{adjustbox}
+\usepackage{caption}
+\usepackage{setspace}
+\usepackage{microtype}
+\usepackage{placeins}
+\usepackage{xcolor}
+\usepackage[authoryear,round]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\setstretch{1.1}
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{0.55em}
+
+% Numbers quoted in the text are written by code/10_paper_numbers.py
+\input{\outdir/paper_numbers.tex}
+
+% To be completed by the candidate
+\newcommand{\CandidateName}{\rule{6cm}{0.4pt}}
+\newcommand{\CandidateNumber}{\rule{4cm}{0.4pt}}
+
+\newcommand{\pv}{\textit{p}}
+\newcommand{\repo}{\url{https://github.com/Gladys-del/beem136-rainfall-maize}}
+\newcommand{\tabin}[1]{\begin{adjustbox}{max width=\textwidth,center}\input{\outdir/tables/#1}\end{adjustbox}}
+
+\begin{document}
+
+% ============================== Title block ==============================
+\begin{center}
+{\LARGE\bfseries Rainfall and Retail Maize Prices in Kenyan Markets}\\[0.6em]
+{\large BEEM136 Research Methods I: Empirical Project}\\[0.9em]
+Candidate name: \CandidateName\\[0.5em]
+Candidate number: \CandidateNumber\\[0.5em]
+January 2027\\[0.4em]
+Code and data: \repo
+\end{center}
+
+\begin{abstract}\noindent
+This paper asks whether rainfall affects retail maize prices in Kenyan markets, and after how long.
+I match monthly WFP market prices for \MainMarkets{} markets to CHIRPS satellite rainfall at each
+market's location, and estimate a distributed-lag panel regression with market and month fixed
+effects. Rainfall six months earlier is associated with lower prices: a one standard deviation
+wetter-than-usual month is followed by prices about \SixPct{}\% lower (wild cluster bootstrap
+\pv{} = \SiteMainSixPwb{} when markets are grouped into \SitesMain{} rainfall sites). No other lag, and no
+cumulative effect over seven months, is detectable. The result survives alternative samples and
+price definitions and the removal of any single market, but it rests on few markets and fewer
+independent rainfall locations still. Every table, figure and number in the paper is produced by a
+public, one-command replication package.
+\end{abstract}
+
+% ============================== 1. Introduction ==============================
+\section{Introduction}
+
+Maize is a staple crop in Kenya, and its production depends on seasonal rainfall. In many areas rain
+arrives in two seasons, the March--May ``long rains'' and the October--December
+``short rains'' \citep{fewsoutlook2024}, and arid and semi-arid areas cover about 80 percent of the
+territory \citep{giews2026}. A drought or an unusually wet season can therefore change how much food
+reaches a market, and so the price a household pays. If food markets were perfectly competitive and
+well connected, a local weather shock would not move local prices, because grain could be brought in
+from elsewhere at little cost. In much of Sub-Saharan Africa, transport is costly and markets are
+thin, so local weather can matter.
+
+The evidence points that way. \citet{brownkshirsagar2015} study monthly food prices in 554 markets in
+51 countries and find that in roughly a fifth of them prices responded to domestic weather
+disturbances in the short run, compared with fewer markets responding to international price changes.
+\citet{baffes2015} find, for 18 Tanzanian maize markets, that weather shocks and harvest cycles
+shape how local prices adjust. \citet{hillfuje2020} use data on 82 Ethiopian retail markets to show
+that the effect of drought on prices depends on the number of months since harvest. More generally,
+panel regressions that use within-location variation in weather are now a standard way to
+learn about economic effects of weather \citep{dell2014}.
+
+This paper asks the same question for Kenya, using market-level data that are free and updated
+regularly: monthly retail maize prices from the World Food Programme (WFP) and satellite rainfall
+estimates from the Climate Hazards Group InfraRed Precipitation with Station data (CHIRPS,
+\citealp{funk2015}). The design compares each market with itself. Rainfall is converted into an
+anomaly, meaning how much wetter or drier a month was than usual for that market at that time of
+year, and log prices are regressed on the current anomaly and its six lags. Market fixed effects
+remove permanent differences between markets, and month fixed effects remove shocks common to all
+markets, such as inflation or fuel prices.
+
+The paper makes two contributions. The first is process. The whole analysis, from the raw WFP file
+and the CHIRPS rasters to the final tables, is rebuilt by a single command from a public repository,
+and the numbers quoted in the text are generated by the code (Section~\ref{sec:replication}). The
+second concerns inference. The main sample has only \MainMarkets{} markets, and several of them lie a few
+kilometres apart and so see nearly the same rainfall. Ordinary cluster-robust standard errors are
+unreliable in such samples \citep{cgm2008,cameronmiller2015}. I therefore report wild cluster
+bootstrap p-values \citep{webb2023} and repeat the inference after grouping neighbouring markets into
+\SitesMain{} rainfall sites.
+
+The main finding is narrow but robust within the sample. Rainfall six months earlier is associated
+with lower maize prices: a one standard deviation increase in the rainfall anomaly goes with prices
+about \SixPct{}\% lower, or roughly \SixKES{} Kenyan shillings (KES) per kilogram at the average price. The
+wild bootstrap \pv-value is \SiteMainSixPwb{} with sites as clusters and \MktMainSixPwb{} with markets as
+clusters. No other lag is significant, and the sum of the seven lags is small and imprecise.
+The lag-six estimate is stable across alternative samples and definitions and when any single market
+is dropped. It should still be read with care. The sample is small, the effect appears at a single lag,
+and the markets are mostly in arid areas and refugee settlements rather than in the main maize-growing
+areas.
+
+Section~\ref{sec:data} describes the data and Section~\ref{sec:methods} the empirical strategy.
+Section~\ref{sec:results} reports the results and robustness checks, and Section~\ref{sec:conclusion}
+concludes.
+
+% ============================== 2. Data ==============================
+\section{Data}\label{sec:data}
+
+\subsection{Retail maize prices}
+
+Prices come from the WFP's market price database for Kenya, distributed through the Humanitarian Data
+Exchange \citep{wfp2026}. The file I use was downloaded in December 2026 and is kept unchanged in the
+repository, so the results do not shift when the live file is updated. It contains \RawRows{} price
+observations for \RawMarkets{} markets, covering many commodities from January 2006 to October 2026.
+
+I keep retail prices of maize grain, in KES per kilogram. The file labels maize grain in three ways
+(``Maize'', ``Maize (white)'' and ``Maize (white, dry)''), and I treat them as one series. Where a market
+reports more than one label in the same month (\DupDropped{} cases), I keep one by a fixed priority
+order, with white maize first; Section~\ref{sec:robust} shows that averaging the overlapping labels
+instead changes nothing. Table~\ref{tab:sample} shows how each step changes the number of observations
+and markets. Prices flagged ``aggregate'' rather than ``actual'' are kept in the main analysis and
+dropped in a robustness check.
+
+To study delayed effects, a market needs a reasonably long price history. The main sample contains the
+\MainMarkets{} markets with at least 48 monthly prices (\MainRows{} observations). A wider sample, used as a
+check, contains the \WideMarkets{} markets with at least 36 (\WideRows{} observations).
+
+\begin{table}[!ht]
+\centering
+\caption{Construction of the price sample}\label{tab:sample}
+\small
+\tabin{sample_construction.tex}
+\par\vspace{2pt}\footnotesize Source: WFP price file for Kenya. Rows are price observations; markets are distinct WFP market identifiers.
+\end{table}
+
+The composition of the main sample matters for how the results should be read. It combines
+\NonCampMainMarkets{} markets in arid and semi-arid areas (Mandera, Kitui, Lodwar, Marsabit, Garissa, Kilifi,
+Kajiado and Marigat) with \CampMainMarkets{} markets inside refugee settlements at Kakuma, Kalobeyei and Dadaab.
+The first group has long records: four markets report from 2006 and four more from 2015, most until
+2020. The settlement markets enter the WFP data only in 2021 (Table~\ref{tab:markets} in the
+Appendix and Figure~\ref{fig:markets}). Of the observations used in the main regressions, \ObsEarly{}
+come from before 2015 (\MktEarly{} markets), \ObsMid{} from 2015--2020 (\MktMid{} markets) and \ObsLate{} from 2021 onwards
+(\MktLate{} markets). The settlement markets account for \CampObsShare{}\% of them. Kakuma is a refugee camp in
+arid Turkana County, and \citet{ifc2018} document a lively informal commercial economy there, with more
+than 2,000 businesses, so prices are set in real markets. But supply chains and the demand of a
+large, concentrated population differ from those of farming areas. All of the observations flagged
+``aggregate'' (\AggShare{}\% of the regression sample) belong to these settlement markets
+(\AggInCampPct{}\%), which makes the ``actual prices only'' check in Section~\ref{sec:robust} close to an
+analysis of the other markets alone.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.85\textwidth]{\outdir/figures/fig1_markets_per_year.png}
+\caption{Markets with at least one price observation per year}\label{fig:markets}
+\par\vspace{2pt}\footnotesize Dark bars: main sample (\MainMarkets{} markets); grey: markets added in the wider sample.
+\end{figure}
+
+\subsection{Rainfall}
+
+Rainfall comes from CHIRPS, a gridded estimate that combines satellite infrared imagery with rain
+gauge records, available at a resolution of 0.05 degrees (about 5.5 km) \citep{funk2015}. I use the monthly
+Africa product for July 2005 to October 2026, starting six months before the first price so that
+every price has its lags. The files were obtained from Digital Earth Africa's public copy on Amazon
+S3 \citep{dea2026}, because the original server could not be reached from the computing environment I
+used; I did not compare the two copies file by file. Of the \RainMonthsTotal{} months in the period,
+\RainMonthsAvail{} are available. \RainMissingList{} are missing from this source. I do not fill them
+in, so a missing month removes that month and the six that follow from the regression sample.
+
+For each market I read the value of the grid cell that contains its coordinates. WFP coordinates are
+rounded to two decimals, and \EdgeMarkets{} of the \EdgeOf{} markets in the wider sample sit exactly on a
+boundary between cells. A fixed rule assigns such points to the cell to the east and south, so the
+extraction does not depend on floating-point rounding.
+
+\subsection{Rainfall anomalies}
+
+Raw rainfall mostly measures the season, so I standardise it. For market $m$ in calendar month $c(t)$,
+the anomaly is
+\begin{equation}
+z_{mt} = \frac{r_{mt} - \bar r_{m,c(t)}}{s_{m,c(t)}},
+\end{equation}
+where $r_{mt}$ is rainfall in millimetres and $\bar r_{m,c(t)}$ and $s_{m,c(t)}$ are the mean and standard
+deviation of that market's rainfall in that calendar month over all available years. The anomaly says
+whether a month was wetter or drier than usual for the time of year, in standard deviations.
+Because the benchmark is built from the sample period (about 21 observations per calendar month),
+it is a within-sample norm and not a long-run climate average. Lags are taken on the complete
+monthly calendar, so a missing month never produces a wrong lag.
+
+\subsection{Merged sample and descriptive statistics}
+
+Table~\ref{tab:panel} shows how the missing rainfall months reduce the sample. Of the \WideRows{}
+price observations in the wider sample, \WithRain{} have rainfall in the same month and
+\WideRegObs{} have all seven lags. In the main sample the regression uses \MainRegObs{} observations, a loss of
+\LossMainPct{}\% (\LossWidePct{}\% in the wider sample).
+
+\begin{table}[!ht]
+\centering
+\caption{Merging prices with rainfall and availability of lags}\label{tab:panel}
+\small
+\tabin{panel_construction.tex}
+\par\vspace{2pt}\footnotesize Lags 0--6 of the rainfall anomaly must all be available for an observation to enter the regressions.
+\end{table}
+
+Table~\ref{tab:summary} gives summary statistics. In the main sample the average price is \PriceMean{} KES per kilogram
+(standard deviation \PriceSD{}, range \PriceMin{} to \PriceMax{}). Prices are nominal and rise over time, which the
+month fixed effects absorb. Average monthly rainfall is about \RainMean{} mm, reflecting the dry
+locations. The anomaly has mean near zero and standard deviation near one by construction; it is
+skewed to the right, with a maximum of \ZMax{} standard deviations, so a few very wet months are
+unusually extreme. Figure~\ref{fig:examples} plots prices and anomalies for the three longest series. Prices drift upward with
+a sharp rise around 2011, and rainfall anomalies vary a lot from month to month.
+
+\begin{table}[!ht]
+\centering
+\caption{Summary statistics}\label{tab:summary}
+\small
+\tabin{summary_stats.tex}
+\par\vspace{2pt}\footnotesize Observations are market-months. Rainfall statistics use observations with rainfall in the same month.
+\end{table}
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.8\textwidth]{\outdir/figures/fig2_price_rain_examples.png}
+\caption{Retail maize prices and rainfall anomalies in the three longest-running markets}\label{fig:examples}
+\par\vspace{2pt}\footnotesize Lines break where months are missing. Mandera has isolated observations after 2020.
+\end{figure}
+
+% ============================== 3. Methods ==============================
+\section{Empirical strategy}\label{sec:methods}
+
+\subsection{Distributed-lag model}
+
+The baseline model relates the log price in market $m$ and month $t$ to the current rainfall anomaly and its six lags:
+\begin{equation}
+\ln P_{mt} = \sum_{k=0}^{6} \beta_k\, z_{m,t-k} + \alpha_m + \gamma_t + \varepsilon_{mt}.
+\label{eq:main}
+\end{equation}
+The market fixed effects $\alpha_m$ absorb permanent differences between markets, such as location or transport
+costs. The month fixed effects $\gamma_t$ absorb anything that moves all markets together in a given month,
+including inflation, fuel prices and national policy. The coefficients are therefore identified from how a
+market's price changes when its own rainfall departs from normal, relative to other markets in the same month.
+Because weather in a given place and month is plausibly unrelated to other local influences on price, this is the
+design used in the weather--economy literature \citep{dell2014}. The estimates remain reduced-form: they
+capture every channel through which rain affects prices, including supply, transport and demand.
+
+A coefficient $\beta_k$ is the change in log price associated with a one standard deviation higher anomaly
+$k$ months earlier. For small values this is the percentage change; the exact value is $100(e^{\beta_k}-1)$.
+The sum $\sum_k\beta_k$ is the cumulative effect of an anomaly that is one standard deviation higher in every one of seven
+months. Equation~\eqref{eq:main} is estimated by OLS in Python \citep{seabold2010}.
+
+\subsection{Inference with few clusters}
+
+Errors are likely correlated over time within a market, so standard errors are clustered by market, with critical
+values from the $t$ distribution with $G-1$ degrees of freedom. With 15 to 19 clusters this may still
+over-reject \citep{cgm2008,cameronmiller2015}. I therefore also compute wild cluster bootstrap-$t$ \pv-values for each
+coefficient and for the sum of lags. The bootstrap imposes the null hypothesis, multiplies the residuals of each cluster by random weights,
+and compares the actual $t$-statistic with its bootstrap distribution. I use \citet{webb2023}'s six-point weights, which
+perform better with few clusters than the standard two-point weights, 9,999 replications and a seed fixed in the code.
+\citet{webb2023} also shows that the standard two-point wild bootstrap performs poorly with fewer than eleven clusters, and that six-point weights improve its reliability.
+The \SitesMain{}-site clustering below is at the edge of that range, so its \pv-values should be treated as indicative.
+
+A second concern is spatial. Markets a few kilometres apart receive almost the same rainfall, so treating each as an independent
+cluster overstates the information in the data. I group markets within 25 km of one another, chained together, into rainfall
+sites. This gives \SitesMain{} sites in the main sample: the five Kakuma and Kalobeyei markets form one site and the two Dadaab
+markets another (Appendix Table~\ref{tab:sites}). The \WideMarkets{} markets of the wider sample form only \SitesWide{} sites, because the
+four additional markets are also in the Kakuma and Kalobeyei area. Standard errors and the bootstrap are repeated with sites as clusters.
+
+\subsection{Additional specifications}
+
+Individual lags are noisy, so I also estimate a smoother model with the current anomaly, the mean of lags 1 to 3, and the mean of
+lags 4 to 6. Robustness checks re-estimate Equation~\eqref{eq:main} (i) on the wider sample, (ii) with overlapping maize labels averaged
+instead of prioritised, (iii) on actual prices only, (iv) from 2015 onwards, when more markets report, and (v) dropping each market in turn.
+
+\subsection{Replication}\label{sec:replication}
+
+The analysis is organised as a numbered sequence of Python scripts called by one entry point, \texttt{run\_all.py}, in the public
+repository whose address is given on the first page. The scripts download the rainfall data, build the sample, estimate the models, and write every table and figure to
+\texttt{output/}. The paper includes those files directly. The numbers in the text are macros written by a script
+(\texttt{10\_paper\_numbers.py}) from the same results, so the text and the tables cannot drift apart. Anything random uses a fixed seed. The README
+documents the software versions (Python 3.14.10), data sources with access dates, and a map from each table and figure to the script that produces it.
+
+% ============================== 4. Results ==============================
+\section{Results}\label{sec:results}
+
+\subsection{Baseline estimates}
+
+Table~\ref{tab:main} reports the baseline estimates and Figure~\ref{fig:lags} plots the main-sample coefficients. Only one lag stands out.
+The coefficient at lag 6 is \MktMainSixEst{} in the main sample (standard error \MktMainSixSE{}) and \MktWideSixEst{} (\MktWideSixSE{})
+in the wider sample. Rainfall in the current month and in months one to five earlier has small coefficients that cannot be
+distinguished from zero.
+
+The size of the lag-six effect is modest but not trivial. An anomaly one standard deviation above normal is associated with prices about
+\SixPct{}\% lower six months later, about \SixKES{} KES per kilogram at the average price of \PriceMean{} KES. A very wet month, two standard deviations above
+normal, goes with prices about \TwoSDPct{}\% lower. For comparison, the standard deviation of prices across the sample is \PriceSD{} KES per kilogram,
+so the rainfall effect is small relative to overall price variation, most of which comes from the trend and common shocks absorbed by the fixed effects.
+The sum of the seven lag coefficients is \MktMainSumEst{} (standard error \MktMainSumSE{}), a cumulative effect that is too imprecise to distinguish from zero.
+
+\begin{table}[!ht]
+\centering
+\caption{Baseline distributed-lag estimates: log retail maize price on rainfall anomalies}\label{tab:main}
+\small
+\tabin{results_main.tex}
+\par\vspace{2pt}\footnotesize Dependent variable: log price (KES per kg). Standard errors clustered by market in parentheses. Stars use $t(G-1)$ critical values: * $p<0.10$, ** $p<0.05$, *** $p<0.01$. Both columns include market and month fixed effects.
+\end{table}
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.6\textwidth]{\outdir/figures/fig3_lag_coefficients.png}
+\caption{Effect of the rainfall anomaly on log price, by lag (main sample)}\label{fig:lags}
+\par\vspace{2pt}\footnotesize Points are coefficients from the first column of Table~\ref{tab:main}; bars are 95\% confidence intervals (market-clustered, $t(G-1)$).
+\end{figure}
+
+\subsection{Inference with few clusters}
+
+Table~\ref{tab:inference} compares inference methods for the lag-six coefficient and for the sum of lags. For lag six, the market-clustered
+$t$-test gives $\pv=\MktMainSixPcl{}$ and the wild cluster bootstrap $\pv=\MktMainSixPwb{}$. Grouping markets into \SitesMain{} rainfall sites leaves the point
+estimate unchanged and the standard error almost so (\SiteMainSixSE{}), with $\pv=\SiteMainSixPcl{}$ from the $t$-test and $\pv=\SiteMainSixPwb{}$ from the wild bootstrap.
+So the conclusion does not depend on how the clusters are drawn, and the bootstrap, which is meant to correct over-rejection with few clusters, does not weaken the result.
+The bootstrap $\pv$-value for the sum of lags is \MktMainSumPwb{} (markets) and \SiteMainSumPwb{} (sites).
+
+Six other lag coefficients and the sum of lags are also tested, so one significant result is less informative than it looks. No other lag has a bootstrap
+$\pv$-value below \OtherLagsMinPwb{} (Appendix Table~\ref{tab:boot}). Multiplying the site-level bootstrap $\pv$-value for lag six by the eight tests
+(a Bonferroni adjustment) gives \BonfSite{}, which is still below 0.05. The wider sample should not be read as independent confirmation, because it contains
+only \SitesWide{} sites, nine of its \WideMarkets{} markets being neighbours in the Kakuma and Kalobeyei area.
+
+\begin{table}[!ht]
+\centering
+\caption{Inference for the lag-six coefficient and the sum of lags}\label{tab:inference}
+\small
+\tabin{results_inference.tex}
+\par\vspace{2pt}\footnotesize ``Market'' and ``site'' give the clusters. $t$: cluster-robust $t$-test with $G-1$ degrees of freedom. Wild: restricted wild cluster bootstrap-$t$ with Webb weights and 9,999 replications. Full results for every lag are in Appendix Tables~\ref{tab:boot} and~\ref{tab:siteclust}.
+\end{table}
+
+\subsection{Robustness}\label{sec:robust}
+
+Table~\ref{tab:robust} re-estimates the model under alternative choices. The lag-six coefficient hardly moves. It is \RobBaseSix{} in the baseline
+and \RobMeanSix{} when overlapping maize labels are averaged. With actual prices only it is \RobActualSix{} (standard error \RobActualSixSE{}) on
+\RobActualN{} observations from \RobActualG{} markets. Because the ``aggregate'' flag appears only in the settlement markets, this specification
+leaves out almost all of them, so the result does not depend on the settlement markets. From 2015 onwards the coefficient is \RobPostSix{} (\RobPostSixSE{}).
+
+Dropping markets one at a time (Appendix Table~\ref{tab:loo} and Figure~\ref{fig:loo}) moves the lag-six coefficient between \LooSixMin{}
+(without \LooSixMinMarket{}) and \LooSixMax{} (without \LooSixMaxMarket{}), and the 95\% interval excludes zero \LooExcl{}. No single market drives the result.
+
+\begin{table}[!ht]
+\centering
+\caption{Robustness of the lag-six coefficient and the sum of lags}\label{tab:robust}
+\small
+\tabin{results_robustness.tex}
+\par\vspace{2pt}\footnotesize Each row re-estimates Equation~\eqref{eq:main}; standard errors clustered by market. The baseline is the main sample.
+\end{table}
+
+\subsection{Smoother lags and cumulative effects}
+
+The smoother model gives a less clear picture (Appendix Table~\ref{tab:smooth}). The mean anomaly over months 4 to 6 has a coefficient of \SmoothFourSixEst{},
+with $\pv=\SmoothFourSixPcl{}$ from the clustered $t$-test but \SmoothFourSixPwb{} from the wild bootstrap; the current month (\SmoothNowPwb{}) and months 1 to 3 (\SmoothOneThreePwb{}) are
+not significant. The effect therefore looks concentrated at exactly six months and does not appear as a smooth build-up over several months.
+
+The cumulative effect is also fragile. Its point estimate is \MktMainSumEst{}, but it moves from \LooSumMin{} when \LooSumMinMarket{} is dropped to \LooSumMax{}
+when \LooSumMaxMarket{} is dropped, and it is \RobPostSum{} (standard error \RobPostSumSE{}) from 2015 onwards (\RobPostN{} observations). That last estimate is larger and more precise,
+but I have not tested it with the bootstrap, so it is suggestive at most. I do not draw conclusions about the total effect of rainfall on prices.
+
+\subsection{Interpretation and limitations}
+
+A delay of about six months is plausible in Kenya's cropping calendar. In many medium-altitude areas, long-rains maize is planted in March to April and harvested in July to August,
+while short-rains maize is harvested between December and March depending on the region \citep{fewsdatabook2025}. Rain during a growing season can therefore affect supply and
+stocks with a delay of several months, which would fit lower prices after wetter periods. This is consistent with the estimate but is not tested here, and
+a harvest-based explanation would usually predict effects spread across neighbouring months, which I do not find. A single-lag effect may also reflect chance in a short, small sample.
+I did not examine lags beyond six months, so I cannot say whether the effect peaks later.
+
+Several features of the data limit what the estimates can show.
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item \textbf{Few markets, and fewer independent locations.} There are \MainMarkets{} markets in the main sample and about \SitesMain{} independent rainfall sites; even the six-point wild bootstrap may be imperfect at this size.
+\item \textbf{Not the main maize-growing areas.} Most markets are in arid and semi-arid areas or refugee settlements. The main producing areas are in the west of the country \citep{fewsoutlook2024}, which the sample hardly covers. Rainfall may therefore
+act through regional supply and trade as much as through local production. WFP markets are also not a random sample of Kenyan markets.
+\item \textbf{Uneven coverage over time.} Only about four markets report before 2015, and settlement markets enter in 2021, so the estimate mixes different markets in different periods.
+\item \textbf{Missing rainfall months.} Four missing months cost \LossMainPct{}\% of the main sample. Rainfall is measured at one grid cell per market, and the anomaly uses a within-sample benchmark.
+\item \textbf{Reduced form.} Rainfall can also affect prices through transport disruption or demand, so the estimates are not purely a supply effect.
+\end{itemize}
+
+% ============================== 5. Conclusion ==============================
+\section{Conclusion}\label{sec:conclusion}
+
+Using monthly WFP prices and CHIRPS rainfall for \MainMarkets{} Kenyan markets, I find that unusually wet months are followed, six months later, by retail maize prices
+that are lower by about \SixPct{}\% per standard deviation of rainfall (\pv{} = \SiteMainSixPwb{} by the wild cluster bootstrap with sites as clusters). The estimate is almost unchanged across
+alternative samples, price definitions and inference methods, and across the removal of any single market. No other lag and no cumulative effect over seven months can be
+distinguished from zero, so I do not claim a general relationship between rainfall and prices.
+
+The main caution is the size and composition of the sample. Fifteen markets provide about ten independent rainfall locations, mostly in arid areas and refugee settlements, and the effect
+shows up at one lag only. The result is best read as suggestive evidence of a delayed price response to rainfall in these markets, not as an estimate for Kenya as a whole.
+
+Future work could extend the lag window beyond six months to see whether the single-lag pattern holds, estimate effects separately for the long and short rains, and add more markets and
+price sources, for example the FEWS NET price series, to cover the main producing areas. The replication package is built so that such extensions need only changes to the configuration and the scripts.
+
+\FloatBarrier
+\label{endmain}
+\newpage
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+% ============================== Appendix ==============================
+\newpage
+\appendix
+\section{Additional tables and figures}
+
+\begin{table}[!ht]
+\centering
+\caption{Markets in the wider sample}\label{tab:markets}
+\small
+\tabin{market_list.tex}
+\par\vspace{2pt}\footnotesize Months: number of monthly prices. Main = 1 if the market belongs to the main sample.
+\end{table}
+
+\begin{table}[!ht]
+\centering
+\caption{Assignment of markets to rainfall sites}\label{tab:sites}
+\small
+\tabin{site_assignment.tex}
+\par\vspace{2pt}\footnotesize Markets within 25 km of one another, chained together, form one site.
+\end{table}
+
+\begin{table}[!ht]
+\centering
+\caption{Wild cluster bootstrap p-values, markets as clusters}\label{tab:boot}
+\small
+\tabin{results_bootstrap.tex}
+\end{table}
+
+\begin{table}[!ht]
+\centering
+\caption{Inference with rainfall sites as clusters}\label{tab:siteclust}
+\small
+\tabin{results_site_cluster.tex}
+\end{table}
+
+\begin{table}[!ht]
+\centering
+\caption{Smoother lag structure}\label{tab:smooth}
+\small
+\tabin{results_smooth.tex}
+\par\vspace{2pt}\footnotesize Variables: current-month anomaly, mean of lags 1--3, mean of lags 4--6. Market and month fixed effects; standard errors clustered by market.
+\end{table}
+
+\begin{table}[!ht]
+\centering
+\caption{Leave-one-market-out estimates (main sample)}\label{tab:loo}
+\small
+\tabin{results_leave_one_out.tex}
+\end{table}
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.75\textwidth]{\outdir/figures/fig4_leave_one_out.png}
+\caption{Lag-six coefficient when each market is dropped in turn (main sample)}\label{fig:loo}
+\end{figure}
+
+\end{document}

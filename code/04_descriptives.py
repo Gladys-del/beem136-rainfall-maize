@@ -46,9 +46,11 @@ plt.close(fig)
 top = p.groupby("market")["month"].nunique().nlargest(3).index
 fig, axes = plt.subplots(2, 1, figsize=(7, 5), sharex=True)
 for m in top:
-    d = p[p["market"] == m].sort_values("month")
-    axes[0].plot(d["month"], d["price"], label=m, lw=1)
-    axes[1].plot(d["month"], d["z_l0"], lw=0.8)
+    # asfreq inserts the missing months as NaN, so lines break at gaps instead of
+    # being drawn straight across years with no data
+    d = p[p["market"] == m].sort_values("month").set_index("month").asfreq("MS")
+    axes[0].plot(d.index, d["price"], label=m, lw=1, marker=".", ms=2)
+    axes[1].plot(d.index, d["z_l0"], lw=0.8, marker=".", ms=2)
 axes[0].set_ylabel("KES per kg"); axes[0].legend(fontsize=8)
 axes[1].set_ylabel("Rainfall anomaly (z)"); axes[1].axhline(0, color="k", lw=0.5)
 fig.tight_layout(); fig.savefig(config.FIGURES / "fig2_price_rain_examples.png", dpi=200)
