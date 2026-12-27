@@ -8,19 +8,21 @@ import patsy
 from statsmodels.regression.linear_model import OLS
 
 
-def design(d: pd.DataFrame, xvars, yvar: str = "log_price"):
-    """Outcome, design matrix (with market and month dummies) and cluster ids (0..G-1)."""
+def design(d: pd.DataFrame, xvars, yvar: str = "log_price", cluster: str = "market_id"):
+    """Outcome, design matrix (with market and month dummies) and cluster ids (0..G-1).
+
+    Standard errors are clustered on column `cluster` (the market by default)."""
     d = d.copy()
     d["ym"] = d["month"].dt.strftime("%Y-%m")
     formula = f"{yvar} ~ " + " + ".join(xvars) + " + C(market_id) + C(ym)"
     y, X = patsy.dmatrices(formula, data=d, return_type="dataframe")
-    groups = pd.factorize(d.loc[y.index, "market_id"])[0]
+    groups = pd.factorize(d.loc[y.index, cluster])[0]
     return y.iloc[:, 0], X, groups
 
 
-def fit_fe(d: pd.DataFrame, xvars, yvar: str = "log_price"):
+def fit_fe(d: pd.DataFrame, xvars, yvar: str = "log_price", cluster: str = "market_id"):
     """Market and month fixed effects; cluster-robust SEs with t(G-1) inference."""
-    y, X, groups = design(d, xvars, yvar)
+    y, X, groups = design(d, xvars, yvar, cluster)
     res = OLS(y, X).fit(cov_type="cluster", cov_kwds={"groups": groups}, use_t=True)
     res.n_clusters = int(groups.max()) + 1
     return res
