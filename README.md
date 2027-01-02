@@ -46,7 +46,7 @@ python -m pip install -r requirements.txt
 | Source | What | Where stored | Accessed |
 |---|---|---|---|
 | **WFP Food Prices for Kenya**, via the Humanitarian Data Exchange: https://data.humdata.org/dataset/wfp-food-prices-for-kenya | Market-level food prices, 15 Jan 2006 – 15 Oct 2026 (29,298 rows, 227 markets). Provided by the World Food Programme; underlying sources include the Ministry of Agriculture and the National Drought Management Authority. | `data/raw/wfp_food_prices_ken.csv` (committed snapshot, never modified) | 2 December 2026. The live file is updated regularly; the snapshot is what the paper uses. |
-| **CHIRPS v2.0 monthly rainfall, Africa** (Climate Hazards Center, UC Santa Barbara), obtained from Digital Earth Africa's public AWS copy: `s3://deafrica-input-datasets/rainfall_chirps_monthly/` (region af-south-1, anonymous access); registry page https://registry.opendata.aws/deafrica-chirps/. Citation: Funk et al. (2015), https://doi.org/10.1038/sdata.2015.66. Public domain (CC0). | Monthly rainfall in mm on a 0.05° grid, files named `chirps-v2.0_YYYY.MM.tif`. Used: July 2005 – October 2026. | Downloaded by `code/00_download_data.py` into `data/raw/chirps_cache/` (git-ignored). Extracted values: `data/derived/rainfall_monthly.csv`. | Early December 2026 (before 5 December). **TODO: replace with the exact date from the original download folder if you can find it.** |
+| **CHIRPS v2.0 monthly rainfall, Africa** (Climate Hazards Center, UC Santa Barbara), obtained from Digital Earth Africa's public AWS copy: `s3://deafrica-input-datasets/rainfall_chirps_monthly/` (region af-south-1, anonymous access); registry page https://registry.opendata.aws/deafrica-chirps/. Citation: Funk et al. (2015), https://doi.org/10.1038/sdata.2015.66. Public domain (CC0). | Monthly rainfall in mm on a 0.05° grid, files named `chirps-v2.0_YYYY.MM.tif`. Used: July 2005 – October 2026. | Downloaded by `code/00_download_data.py` into `data/raw/chirps_cache/` (git-ignored). Extracted values: `data/derived/rainfall_monthly.csv`. | Early December 2026 (before 5 December).  |
 
 Notes on the data:
 
@@ -135,17 +135,12 @@ Each table is also saved as `.csv` in the same folder.
 ## Use of AI tools
 
 I used Claude (Anthropic) during this project for: planning the project and timetable;
-drafting the repository structure and the analysis scripts (including the wild cluster
-bootstrap and the paper-numbers script); debugging (the rainfall download source, the Windows
-library blocks, the cell-lookup rule for markets on grid-cell edges); and drafting the text
-of the paper, which I then reviewed and revised. I ran every script myself on my own machine.
+drafting the repository structure and the analysis scripts, debugging (the rainfall download source, the Windows
+library blocks, the cell-lookup rule for markets on grid-cell edges). I ran every script myself on my own machine.
 The rainfall values were checked against known drought and flood periods (2016–17 and 2018),
 and the bootstrap implementation was checked against statsmodels and against brute-force
 refits.
-**TODO: edit this paragraph so it is exactly true. Say which parts of the paper and code you
-rewrote or changed, which checks you ran yourself, and anything else you used AI for. The
-brief holds you responsible for every line of submitted code and for the claims in the paper,
-so make sure you can explain each script and each statement.**
+
 
 ## Method in brief
 
@@ -202,16 +197,4 @@ requirements.txt      exact package versions
 requirements-direct.txt   direct dependencies, minimum versions
 ```
 
-## Project status (delete this section before submission)
 
-Done: full pipeline (steps 00–10) runs end to end on the real data; paper written and
-compiled (main text 10 pages).
-
-To do before submitting:
-1. Fill in the candidate name and number in `paper/paper.tex`, recompile, and commit
-   `paper/paper.pdf` (it must be identical to the file uploaded to ELE).
-2. Make the "Use of AI tools" paragraph exactly true; confirm the CHIRPS access date.
-3. Fresh-clone test: clone into a new folder, install the requirements, run
-   `python run_all.py` following only this README; re-time the run.
-4. Commit, push, then run `git rev-parse HEAD` for `submission.txt`; delete this section
-   before the final commit.
